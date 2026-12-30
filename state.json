@@ -1,7 +1,7 @@
 {
   "task": "Replace pointed tent with modern gable frame tent and add default colored tablecloths",
-  "stage": "verified-ready-to-publish",
-  "nextStep": "Push established GitHub Pages preview; verify release and deliver revised procurement attachments",
+  "stage": "complete",
+  "nextStep": "Owner reviews modern frame and linen preview; no equipment purchase authorized",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,21 +14,22 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:15:10.160576+00:00",
+  "timestamp": "2026-12-30T04:16:24.414145+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "f5011b0e9c46a17fa36db733c7a493e3c0145b04",
+  "runtimeCommit": "bab239248b94d4724408c4d73530de5910841952",
   "verification": {
-    "unitTestsPassed": 16,
+    "unitTestsPassed": 22,
     "publicMobileChecksPassed": 16,
-    "independentReview": "WebKit320/390 copy, form, privacy approved; RFC mailto space encoding fixed",
+    "independentReview": "Approved modern gable and linens WebKit320; pricing/state/gallery and procurement math verified",
     "physicalPhoneInstallation": "unverified",
     "builtPwaChecksPassed": 16,
     "seededCacheUpgradeChecksPassed": 10,
     "chromeDevTools": "snapshot,console,network,geometry,screenshot verified",
     "quoteMockupChecksPassed": 6,
-    "publicQuoteMockupChecksPassed": 6
+    "publicQuoteMockupChecksPassed": 6,
+    "targetedLinenBrowserChecksPassed": 10
   },
   "diagnosis": {
     "reproduced": "old7503f61 CSS with1f5d957 HTML",
@@ -54,5 +55,5 @@
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
   ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=4630d6462f96"
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=ca4d1e414f27"
 }
