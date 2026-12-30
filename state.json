@@ -1,7 +1,7 @@
 {
   "task": "Place Guests/Rentals/Estimate at top and integrate view controls into scene",
-  "stage": "canvas-controls-verified",
-  "nextStep": "Publish top planner navigation and canvas-integrated controls",
+  "stage": "complete",
+  "nextStep": "Owner reviews top planner navigation and canvas-integrated controls",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:47:31.060206+00:00",
+  "timestamp": "2026-12-30T04:48:49.929070+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "066288467454",
+  "release": "06d9ce5aa743",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
@@ -55,5 +55,5 @@
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
   ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=066288467454"
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=06d9ce5aa743"
 }
