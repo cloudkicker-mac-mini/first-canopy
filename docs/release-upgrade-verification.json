@@ -13,7 +13,7 @@
     {
       "name": "New HTML identifies complete immutable release",
       "pass": true,
-      "detail": "634d2441ee2e"
+      "detail": "4630d6462f96"
     },
     {
       "name": "Warm cached upgrade fixes header",
@@ -29,8 +29,8 @@
       "name": "Runtime graph is fingerprinted",
       "pass": true,
       "detail": [
-        "http://127.0.0.1:4176/first-canopy/styles.634d2441ee2e.css",
-        "http://127.0.0.1:4176/first-canopy/app.634d2441ee2e.js"
+        "http://127.0.0.1:4176/first-canopy/styles.4630d6462f96.css",
+        "http://127.0.0.1:4176/first-canopy/app.4630d6462f96.js"
       ]
     },
     {
@@ -38,52 +38,62 @@
       "pass": true,
       "detail": [
         {
-          "path": "app.634d2441ee2e.js",
+          "path": "app.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "mobile.634d2441ee2e.js",
+          "path": "mobile.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "config.634d2441ee2e.js",
+          "path": "config.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "model.634d2441ee2e.js",
+          "path": "inquiry.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "plan-store.634d2441ee2e.js",
+          "path": "model.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "model.634d2441ee2e.js",
+          "path": "plan-store.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "app.634d2441ee2e.js",
+          "path": "app.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "config.634d2441ee2e.js",
+          "path": "model.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "mobile.634d2441ee2e.js",
+          "path": "config.4630d6462f96.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "plan-store.634d2441ee2e.js",
+          "path": "inquiry.4630d6462f96.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "mobile.4630d6462f96.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "plan-store.4630d6462f96.js",
           "release": "new",
           "status": 200
         }
@@ -188,6 +198,11 @@
       "status": 200
     },
     {
+      "path": "assets/icon-512.png",
+      "release": "old",
+      "status": 200
+    },
+    {
       "path": "assets/icon-maskable-512.png",
       "release": "old",
       "status": 200
@@ -198,11 +213,6 @@
       "status": 200
     },
     {
-      "path": "assets/icon-512.png",
-      "release": "old",
-      "status": 200
-    },
-    {
       "path": "index.html",
       "release": "old",
       "status": 200
@@ -213,52 +223,62 @@
       "status": 200
     },
     {
-      "path": "app.634d2441ee2e.js",
+      "path": "styles.4630d6462f96.css",
       "release": "new",
       "status": 200
     },
     {
-      "path": "styles.634d2441ee2e.css",
+      "path": "app.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-green-gold.634d2441ee2e.webp",
+      "path": "assets/logo-green-gold.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-mark.634d2441ee2e.webp",
+      "path": "assets/products/celina-pinnacle-20x20.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/hero-gathering.634d2441ee2e.webp",
+      "path": "assets/logo-mark.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "mobile.634d2441ee2e.js",
+      "path": "assets/products/resin-chair-white.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "config.634d2441ee2e.js",
+      "path": "mobile.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "model.634d2441ee2e.js",
+      "path": "config.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "plan-store.634d2441ee2e.js",
+      "path": "inquiry.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-192.634d2441ee2e.png",
+      "path": "model.4630d6462f96.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "plan-store.4630d6462f96.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-192.4630d6462f96.png",
       "release": "new",
       "status": 200
     },
@@ -283,67 +303,92 @@
       "status": 200
     },
     {
-      "path": "styles.634d2441ee2e.css",
+      "path": "styles.4630d6462f96.css",
       "release": "new",
       "status": 200
     },
     {
-      "path": "model.634d2441ee2e.js",
+      "path": "app.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "app.634d2441ee2e.js",
+      "path": "model.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "config.634d2441ee2e.js",
+      "path": "config.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "mobile.634d2441ee2e.js",
+      "path": "inquiry.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "plan-store.634d2441ee2e.js",
+      "path": "mobile.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/apple-touch-icon.634d2441ee2e.png",
+      "path": "plan-store.4630d6462f96.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/hero-gathering.634d2441ee2e.webp",
+      "path": "assets/apple-touch-icon.4630d6462f96.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-192.634d2441ee2e.png",
+      "path": "assets/hero-gathering.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-512.634d2441ee2e.png",
+      "path": "assets/icon-192.4630d6462f96.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-maskable-512.634d2441ee2e.png",
+      "path": "assets/icon-512.4630d6462f96.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-mark.634d2441ee2e.webp",
+      "path": "assets/icon-maskable-512.4630d6462f96.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-green-gold.634d2441ee2e.webp",
+      "path": "assets/logo-green-gold.4630d6462f96.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-mark.4630d6462f96.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/celina-pinnacle-20x20.4630d6462f96.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/lifetime-22901.4630d6462f96.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/lifetime-280301.4630d6462f96.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/resin-chair-white.4630d6462f96.webp",
       "release": "new",
       "status": 200
     },

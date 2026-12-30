@@ -1,7 +1,7 @@
 {
   "task": "Select a coordinated budget-conscious rental inventory and integrate exact product photography into the mockup",
-  "stage": "verified-ready-to-publish",
-  "nextStep": "Commit/push requested GitHub Pages mockup; verify live release and deliver PDF/CSV",
+  "stage": "complete",
+  "nextStep": "Owner reviews staged procurement plan and photographed preview; no purchases authorized",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:04:53.404398+00:00",
+  "timestamp": "2026-12-30T04:06:00.107743+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -36,7 +36,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "bdf9bd886cfe",
+  "release": "4630d6462f96",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
@@ -53,5 +53,6 @@
     "Monitored reservation inbox",
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
-  ]
+  ],
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=4630d6462f96"
 }
