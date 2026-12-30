@@ -1,59 +1,11 @@
 {
-  "task": "Place Guests/Rentals/Estimate at top and integrate view controls into scene",
-  "stage": "complete",
-  "nextStep": "Owner reviews top planner navigation and canvas-integrated controls",
+  "task": "Two-line planner navigation labels",
+  "stage": "publishing",
+  "nextStep": "Verify GitHub Pages release",
   "blockers": [],
   "artifacts": [
-    "SPEC.md",
-    "README.md",
-    "docs/MARKET-RESEARCH.md",
-    "docs/BUSINESS-LAUNCH-PLAN.md",
-    "docs/ASSETS.md",
-    "assets/logo-green-gold.png",
-    "assets/hero-gathering.webp",
-    "docs/REDESIGN-DECISIONS.md",
-    "docs/release-upgrade-verification.json"
+    "mobile.js",
+    "styles.css"
   ],
-  "timestamp": "2026-12-30T04:48:49.929070+00:00",
-  "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
-  "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
-  "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "8fda360e78aca1d7de156d56c68b7a050e470814",
-  "verification": {
-    "unitTestsPassed": 22,
-    "publicMobileChecksPassed": 16,
-    "independentReview": "Approved modern gable and linens WebKit320; pricing/state/gallery and procurement math verified",
-    "physicalPhoneInstallation": "unverified",
-    "builtPwaChecksPassed": 16,
-    "seededCacheUpgradeChecksPassed": 10,
-    "chromeDevTools": "snapshot,console,network,geometry,screenshot verified",
-    "quoteMockupChecksPassed": 6,
-    "publicQuoteMockupChecksPassed": 6,
-    "targetedLinenBrowserChecksPassed": 10
-  },
-  "diagnosis": {
-    "reproduced": "old7503f61 CSS with1f5d957 HTML",
-    "viewport": 390,
-    "brokenMarkWidth": 270.90625,
-    "freshMarkWidth": 56
-  },
-  "release": "06d9ce5aa743",
-  "requirements": [
-    "Default Explore including standalone launch",
-    "Separate Build calculator",
-    "No Get app button",
-    "Bottom navigation visible and usable during Build",
-    "Roomier single scrolling workspace; no trapped tiny control panel"
-  ],
-  "scope": "Research and business buy-list recommendation plus GitHub mockup update. No equipment purchase or live operational activation.",
-  "mockupIdentity": {
-    "domain": "firstcanopyrental.com",
-    "email": "hello@firstcanopyrental.com"
-  },
-  "futureProductionSetup": [
-    "Monitored reservation inbox",
-    "Approved rates and verified inventory",
-    "Business operating readiness and booking terms"
-  ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=06d9ce5aa743"
+  "timestamp": "2026-12-30T04:54:02.294821+00:00"
 }
