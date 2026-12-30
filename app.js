@@ -56,6 +56,22 @@ $('#submit-request').textContent=contactReady?'Continue to email':'Quote contact
 $('.request-note').textContent=contactReady?'Email your event details and rental plan to request availability and a written quote. Your email app opens with the details filled in; send the message there.':'Save your plan while our quote contact is being connected.';
 $('.privacy-note').textContent='Your contact details are used only to prepare the email you choose to send. We do not store them in saved plans or shared links.';
 if(contactReady){const contact=document.createElement('p');contact.className='quote-contact';const a=document.createElement('a');a.href='mailto:'+encodeURIComponent(BUSINESS.reservationEmail);a.textContent='Email First Canopy directly';contact.append(a);$('.request-note').after(contact);}
-$('[data-price="tent"]').textContent=`from ${money(RATES.tents['20x20'])}`;$('[data-price="chair"]').textContent=`${money(RATES.chair)} / chair`;$('[data-price="table"]').textContent=`from ${money(RATES.banquet)}`;$('#year').textContent=new Date().getFullYear();update();
+$('[data-price="tent"]').textContent=`${money(RATES.tents['20x20'])} / event`;$('[data-price="chair"]').textContent=`${money(RATES.chair)} / chair`;$('[data-price="table"]').textContent=`${money(RATES.banquet)} / table`;$('[data-price="round"]').textContent=`${money(RATES.round)} / table`;$('#year').textContent=new Date().getFullYear();update();
 
 initMobile({getState:()=>state,setState:next=>{state=normalize(next);update();},notify:toast});
+
+// Supplier photographs are a separate, keyboard-accessible gallery—not the event illustration.
+const galleryButtons=[...document.querySelectorAll('[data-gallery]')];
+const galleryProducts=galleryButtons.map((button,index)=>({
+ title:['CELINA Pinnacle · 20 × 20','White padded resin chair · CY-RFWT','Lifetime 22901 · 6-foot banquet table','Lifetime 280301 · 60-inch round table'][index],
+ src:button.querySelector('img').getAttribute('src'),alt:button.querySelector('img').alt,
+ caption:button.closest('article').querySelector('.product-image-note').textContent
+}));
+const productDialog=$('#product-lightbox');let galleryIndex=0,galleryTrigger;
+function showProduct(index){galleryIndex=(index+galleryProducts.length)%galleryProducts.length;const product=galleryProducts[galleryIndex];productDialog.dataset.product=String(galleryIndex);$('#gallery-title').textContent=product.title;$('#gallery-image').src=product.src;$('#gallery-image').alt=product.alt;$('#gallery-caption').textContent=product.caption;$('#gallery-count').textContent=`${galleryIndex+1} / ${galleryProducts.length}`;}
+galleryButtons.forEach((button,index)=>button.addEventListener('click',()=>{galleryTrigger=button;showProduct(index);productDialog.showModal();$('#gallery-close').focus();}));
+$('#gallery-close').addEventListener('click',()=>productDialog.close());$('#gallery-prev').addEventListener('click',()=>showProduct(galleryIndex-1));$('#gallery-next').addEventListener('click',()=>showProduct(galleryIndex+1));
+productDialog.addEventListener('keydown',event=>{if(event.key==='ArrowRight'){event.preventDefault();showProduct(galleryIndex+1);}if(event.key==='ArrowLeft'){event.preventDefault();showProduct(galleryIndex-1);}});
+productDialog.addEventListener('close',()=>galleryTrigger?.focus({preventScroll:true}));
+productDialog.addEventListener('click',event=>{if(event.target===productDialog){const r=productDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)productDialog.close();}});
+document.querySelectorAll('[data-catalog]').forEach(link=>link.addEventListener('click',()=>{const item=link.dataset.catalog;if(item==='round'||item==='table'){state.tableType=item==='round'?'round':'banquet';state.tables=Math.ceil(state.guests/(item==='round'?8:6));}if(item==='chair'&&!state.chairs)state.chairs=state.guests;if(item==='tent')state.tent='20x20';update();}));

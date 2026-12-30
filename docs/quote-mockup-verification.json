@@ -1,5 +1,5 @@
 {
-  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=bdf9bd886cfe",
+  "base": "http://127.0.0.1:4175/",
   "checks": [
     "No internal launch-planning language in customer-visible copy",
     "Chosen domain and email used in final mockup",

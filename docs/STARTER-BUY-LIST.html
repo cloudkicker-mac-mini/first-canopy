@@ -1,0 +1,317 @@
+<!doctype html><html><head><meta charset="utf-8"><title>First Canopy Starter Buy List</title><style>
+@page { size: letter; margin: 0.45in 0.54in 0.52in 0.54in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #263238;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.31;
+}
+.header {
+  border-bottom: 3px solid #7AA0B8;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  min-height: 84px;
+  padding-right: 136px;
+  position: relative;
+}
+.brand-logo {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  width: 122px;
+  height: auto;
+}
+.kicker {
+  color: #54768A;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+h1 {
+  margin: 0 0 4px 0;
+  color: #263238;
+  font-size: 19pt;
+  line-height: 1.12;
+}
+.subtitle {
+  color: #626b78;
+  font-size: 9.5pt;
+  margin: 0;
+}
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 9px;
+  color: #626b78;
+  font-size: 7.8pt;
+}
+h2 {
+  color: #263238;
+  border-bottom: 2px solid #C9D8E2;
+  padding-bottom: 3px;
+  margin: 11px 0 6px 0;
+  font-size: 12pt;
+}
+h3 {
+  margin: 0 0 4px 0;
+  color: #263238;
+  font-size: 9.2pt;
+}
+p { margin: 0 0 5px 0; }
+ul { margin: 4px 0 0 16px; padding: 0; }
+li { margin-bottom: 3px; }
+.summary {
+  background: #F6FAFC;
+  border-left: 4px solid #7AA0B8;
+  border-radius: 0 4px 4px 0;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 10px 0 12px 0;
+}
+.status-card {
+  border: 1px solid #DCE6EC;
+  border-radius: 6px;
+  padding: 8px;
+  min-height: 66px;
+}
+.status-card strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #263238;
+}
+.badge {
+  display: inline-block;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+}
+.green { background: #E4F3EA; color: #2E6B48; }
+.yellow { background: #EEF5F8; color: #54768A; }
+.blue { background: #E8F1F6; color: #365F75; }
+.gray { background: #EEF2F4; color: #5B6870; }
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.panel {
+  border: 1px solid #DCE6EC;
+  border-radius: 6px;
+  padding: 9px 10px;
+  page-break-inside: avoid;
+}
+.panel.accent { border-left: 4px solid #7AA0B8; border-radius: 0 6px 6px 0; }
+.panel.green-accent { border-left: 4px solid #79B58A; border-radius: 0 6px 6px 0; }
+.panel.blue-accent { border-left: 4px solid #8CB5CC; border-radius: 0 6px 6px 0; }
+.panel.gold-accent { border-left: 4px solid #AFC6B5; border-radius: 0 6px 6px 0; }
+.flow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+  margin: 6px 0 8px 0;
+}
+.step {
+  background: #F8FBFC;
+  border: 1px solid #DCE6EC;
+  border-radius: 6px;
+  padding: 8px;
+  min-height: 67px;
+  position: relative;
+}
+.step-num {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #7AA0B8;
+  color: #fff;
+  font-size: 7pt;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0 8px 0;
+}
+th {
+  background: #4E6572;
+  color: #fff;
+  font-size: 7.5pt;
+  text-align: left;
+  padding: 5px 6px;
+}
+td {
+  border-bottom: 1px solid #DCE6EC;
+  padding: 5px 6px;
+  vertical-align: top;
+}
+tr:nth-child(even) td { background: #F8FBFC; }
+.compact-list li { margin-bottom: 2px; }
+.note {
+  color: #5B6870;
+  font-size: 8pt;
+}
+.callout {
+  background: #F0F8F3;
+  border-left: 4px solid #79B58A;
+  border-radius: 0 4px 4px 0;
+  padding: 8px 10px;
+  margin: 8px 0 10px 0;
+}
+.footer {
+  margin-top: 14px;
+  border-top: 2px solid #C9D8E2;
+  padding-top: 7px;
+  text-align: center;
+  color: #687385;
+  font-size: 7.5pt;
+}
+.page-break { page-break-before: always; }
+@page{size:letter;margin:.6in}body{font-size:10pt;line-height:1.45}h1{font-size:26pt}h2{margin-top:24px;break-after:avoid;color:#173d31}h3{margin-top:18px;break-after:avoid}p,li{orphans:3;widows:3}table{font-size:8pt;width:100%;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #d6ded6;text-align:left;vertical-align:top}thead{display:table-header-group}tr{break-inside:avoid}a{color:#225844;overflow-wrap:anywhere}ul,ol{padding-left:19px}.cover{break-after:page;padding-top:.6in}.cover h1{font-size:40pt;line-height:1.15;margin:30px 0;color:#173d31}.cover .subtitle{font-size:15pt}.metrics{display:flex;gap:22px;margin:35px 0;padding:20px 0;border-block:1px solid #c1b27d}.metrics div{flex:1}.metrics strong{display:block;font-size:23pt;color:#173d31}.kicker{color:#927d3c}</style></head><body><section class="cover"><img src="../assets/logo-mark.webp" width="90"><p class="kicker">FIRST CANOPY · OWNER PLAYBOOK</p><h1>Start small.<br>Look considered.<br>Buy equipment that lasts.</h1><p class="subtitle">Coordinated inventory, local competition and a staged purchase plan.</p><div class="metrics"><div><strong>24</strong>covered dining guests</div><div><strong>$4,287</strong>listed equipment + carts</div><div><strong>$7.5–8k</strong>equipment planning ceiling</div></div><p>Recommended: one CELINA high-peak, 44 padded-resin chairs, eight seamless commercial tables. Bigger tents and round tables come later.</p><p>December 29, 2026 · Research recommendation, not an order or delivered supplier quote.</p></section><h1>First Canopy — buy deliberately, look coordinated</h1>
+<p>Researched December 29, 2026. Owner planning document, not a purchase order. Prices are public listings, not Washington-delivered quotes. Nothing has been purchased. The published website remains a finished customer-facing mockup.</p>
+<h2>Recommendation</h2>
+<p>Start with one white 20×20 high-peak tent, 44 matching white padded-resin chairs and eight commercial one-piece 6ft tables. Sell a comfortable 24-person covered dining layout and up to 40-person furniture-only layouts. Keep four chairs as service spares. Do not spend launch capital on three tent sizes, mixed chair models, decorative inventory or a large round-table fleet.</p>
+<p>The clean look comes from an opaque white tent, matching chair finish, padded seats, consistent tables and careful condition—not inflated luxury claims. HDPE tables are practical commercial furniture, not decorative dining tables. Show them bare; linens, lighting, sidewalls and décor are not included unless separately quoted.</p>
+<h2>Exact initial shopping basket</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Exact selection</th>
+<th style="text-align: right;">Qty</th>
+<th style="text-align: right;">Listed unit</th>
+<th style="text-align: right;">Extension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tent</td>
+<td>CELINA Pinnacle <strong>C08Y20X20</strong>, white 16oz blockout, 8ft complete kit</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">$2,187.70</td>
+<td style="text-align: right;">$2,187.70</td>
+</tr>
+<tr>
+<td>Chairs</td>
+<td>TentandTable <strong>CY-RFWT</strong>, white padded resin folding chair</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">$22.99</td>
+<td style="text-align: right;">$1,011.56</td>
+</tr>
+<tr>
+<td>Tables</td>
+<td>Lifetime <strong>22901</strong>, white-granite commercial 72×30in, one-piece top</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">$100.98</td>
+<td style="text-align: right;">$807.84</td>
+</tr>
+<tr>
+<td>Chair carts</td>
+<td>TentandTable black standard rolling folding-chair cart, 25-resin capacity</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">$139.99</td>
+<td style="text-align: right;">$279.98</td>
+</tr>
+<tr>
+<td><strong>Priced equipment total</strong></td>
+<td></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>$4,287.08</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Core tent/chair/table subtotal without carts: <strong>$4,007.10</strong>. Chair listing is promotional and requires multiples of four; 44 fits. Confirm residential/liftgate freight and actual availability before ordering. No sales-tax exemption is assumed.</p>
+<h3>Why this tent — quality over the cheapest headline</h3>
+<p>The <a href="https://gettent.com/20-x-20-pinnacle-series-high-peak-frame-tent-cross-cable-marquee-complete/">CELINA Pinnacle C08Y20X20</a> is the preferred purchase candidate: white 16oz blockout top, 8ft aluminum frame, complete stake/ratchet package. Its page states a one-year materials/workmanship warranty, with limitations. Listed base $2,187.70; obtain a written configuration-specific delivered quote including the chosen stakes, straps, fittings, fire documentation and replacement support. This is not an unconditional checkout total. No sidewalls or liner in the starter kit.</p>
+<p>The <a href="https://gettent.com/product_images/pdf/C08Y20X20-20-x-20-pinnacle-series-high-peak-frame-tent-1-pc-manual.pdf">CELINA manual</a> lists 326lb, longest piece 9ft3in and two-to-three-person installation. This is a temporary shelter, not a snow-load structure. Wet ground reduces stake holding; included stakes are not universal code compliance. Confirm anchoring, utility locating, clear perimeter, weather limits and venue acceptance for each job. Plan trained setup, a drop cloth and dry storage. No hard-surface starter offer without separately designed/costed ballast. Confirm the actual anchoring envelope; 20×20 is roof area, not the full yard clearance.</p>
+<p><strong>Why not the cheaper Vertex?</strong> <a href="https://americantent.com/products/20x20-vertex-high-peak-tent">American Tent Vertex</a> is $1,999 with stakes/ratchets, but its <a href="https://americantent.com/pages/terms-conditions">current terms</a> disclaim warranties and restrict initial defect correction. That pushes CELINA ahead for a new operator despite the roughly $188.70 headline premium. If comparing a written Vertex exception, its <a href="https://americantent.com/cdn/shop/files/20x20CrossCable_Setup.pdf">manual</a> also requires soil/anchor assessment, no snow load and above-freezing storage; its eight-foot legs use roughly six-foot anchor offsets. Do not transfer either model’s dimensions or limits to the other.</p>
+<h3>Why these chairs and tables</h3>
+<p>The <a href="https://www.tentandtable.net/white-resin-folding-chairs.html">CY-RFWT chair</a> offers a white through-color resin frame and replaceable padded vinyl seat at $22.99. Published weight is 13lb: 44 chairs alone weigh <strong>572lb</strong>. Buy a four-chair trial pack before the balance; check comfort, joint stability, finish consistency, pad attachment and cleaning. Ask for replacement pad/foot availability. Static test-load advertising is not a guest weight limit. The <a href="https://www.tentandtable.net/rolling-folding-chair-cart-black-standard.html">cart</a> holds 25 resin chairs, not the larger poly-chair quantity; two carry the fleet with spare capacity.</p>
+<p><a href="https://www.homedepot.com/p/Lifetime-72-in-White-Plastic-Portable-Folding-Banquet-Table-22901/100656193">Lifetime 22901 at Home Depot</a> is $100.98, weighs about 33lb and has a 10-year limited warranty. The top stays in one piece; only legs fold. Six dining seats per table is our planning basis. Eight tables weigh approximately <strong>264lb</strong>. The <a href="https://www.lifetime.com/lifetime-2901g-6-foot-folding-tablecommercial">manufacturer family page</a> lists 22901 among its commercial model aliases. Verify that exact SKU; a cheaper residential/fold-in-half substitute is not equivalent. White granite has a subtly speckled finish, not gloss pure white.</p>
+<h2>All-in equipment planning allowance</h2>
+<p>These are explicit owner estimates, <strong>not supplier quotes</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Additional need</th>
+<th style="text-align: right;">Allowance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Installation tools, anchor verification/training and supplementary hardware reserve</td>
+<td style="text-align: right;">$650</td>
+</tr>
+<tr>
+<td>Drop cloth, protective storage, drying/cleaning supplies and spare pads/feet</td>
+<td style="text-align: right;">$450</td>
+</tr>
+<tr>
+<td>Table handling/cart/straps reserve — final cart must fit 72×30in tables</td>
+<td style="text-align: right;">$250</td>
+</tr>
+<tr>
+<td>Consolidated freight/liftgate allowance</td>
+<td style="text-align: right;">$600–$1,200</td>
+</tr>
+<tr>
+<td>Tax reserve — actual destination/treatment must be calculated</td>
+<td style="text-align: right;">$500–$650</td>
+</tr>
+<tr>
+<td><strong>Priced goods plus these allowances</strong></td>
+<td style="text-align: right;"><strong>$6,737.08–$7,487.08</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Anchor design, ballast, freight or storage requirements can exceed these reserves. Carry a <strong>$7,500–$8,000 equipment planning ceiling</strong>, not a promise to launch for that amount. Vehicle/trailer purchase, insurance, storage rent, business setup, working capital and payroll are excluded. If those assets are not available, they change the business case substantially.</p>
+<p>Furniture alone is 836lb; two 35lb carts bring that to <strong>906lb before tent/tools</strong>. A cart carrying 25 chairs weighs about <strong>360lb</strong>; verify ramp, ground access, door width and loading method. The protection allowance includes two cart straps ($19.98) and two covers ($59.98), not extra line items on top. It does not buy a heated drying room. Require the tent's confirmed packed weight and compare the entire loaded shipment against the actual vehicle/trailer payload and securement limits. It needs covered transport accommodating 9ft3in poles and full-length tables. Do not assume a pickup or an inexpensive trailer is sufficient. Reserve a real place to spread and dry a wet 20×20 top.</p>
+<h2>Stage purchases</h2>
+<ol>
+<li><strong>Validate handling:</strong> four-chair trial pack ($91.96, part of the 44, not additional) and one 22901 table ($100.98, part of the eight). Inspect samples and get delivered tent/remaining goods quotes. Confirm crew, transport, dry storage and venue acceptance. Do not book paid tent installations before those are workable.</li>
+<li><strong>Complete the initial basket:</strong> remaining 40 chairs, seven tables, tent, carts and setup/condition kit. Mark/model every item and photograph the actual fleet together.</li>
+<li><strong>Add only against demand:</strong> four <a href="https://www.homedepot.com/p/Lifetime-60-in-White-Plastic-Round-Stackable-Folding-Table-280301/205706751">Lifetime 280301 60in rounds</a> at the currently displayed <strong>$224.98 = $899.92</strong> before freight/tax. Five-foot rigid tabletops need substantial transport space. Add larger tents only after repeat lost-quote evidence and a suitable crew/vehicle. Cross-rental is an option to negotiate, not an existing partnership.</li>
+</ol>
+<p>The mockup's larger tent/round-table plans describe an eventual collection. They are <strong>not</strong> a recommendation to buy that whole collection now or evidence of stock on hand.</p>
+<h2>Alternatives considered</h2>
+<ul>
+<li><a href="https://gettent.com/20-x-20-pinnacle-series-high-peak-frame-tent-cross-cable-marquee-complete/">CELINA Pinnacle C08Y20X20</a>: listed $2,187.70, configurable frame/top/stakes. Our preferred quality-value candidate because its published one-year warranty is clearer; do not compare its headline amount to a fully configured delivered Vertex without matching components. Its larger 20×30/20×40 catalog prices are close enough to question buying an intermediate size. Neither two small tents nor a gutter makes one engineered large tent.</li>
+<li><a href="https://www.tentandtable.net/20-x-20-high-peak-frame-party-tent-white.html">TentandTable BT-FH22WT</a>: $1,499.99 sale. The page's 40°F low-temperature threshold is a poor fit for an unqualified Northwest year-round promise. Do not choose it solely to save about $688.</li>
+<li><a href="https://www.tentandtable.net/72-rectangle-banquet-plastic-table.html">TentandTable AX-EB3072 table</a>: $68.99 sale versus $100.98 Lifetime. Lower up-front cost, but the listed one-year warranty is less compelling for a repeat-rental fleet. Comparing advertised load numbers across different tests would not establish superiority.</li>
+<li>Basic metal-frame plastic chairs: cheaper to buy, but very visible in photos and crowded local competition. The padded resin step-up is the clearest affordable visual distinction. Chiavari chairs, heaters, clear tops and décor can wait.</li>
+</ul>
+<h2>Local competition: matched carefully</h2>
+<p>Checked public catalogs, not telephone quotes. Tax, travel and setup can materially change totals.</p>
+<ul>
+<li><a href="https://www.snohomisheventrentals.com/tent-packages-marysville-wa">Snohomish Tent and Event Rentals, Marysville</a>: $699 for a 20×20 high-peak tent, four 60in rounds, two 6ft service tables and 40 basic chairs; grass setup/removal and delivery within 10 miles included. Resin upgrade +$80 → <strong>$779</strong>. Four eight-seat rounds only seat 32 diners; do not copy “40 guests” without reconciling layout. <a href="https://www.snohomisheventrentals.com/chair-rentals-marysville-wa">Resin chairs</a> list $3.90. They already offer <a href="https://www.snohomisheventrentals.com/lujo-events-3d-tent-modeling-marysville-wa">3D layout service</a>, so visualization alone is not unique.</li>
+<li><a href="https://mateopartyco.com/rentals">Mateo Party Co, Everett</a>: basic chairs $2.50, 6ft tables $12, 60in rounds $16. <strong>Inflatable</strong> 20×20 $275 is not a matched frame-tent alternative. Furniture-only 24 chairs/four tables = <strong>$108</strong>; 40/seven = <strong>$184</strong>. <a href="https://mateopartyco.com/faq">FAQ</a> adds furniture placement at $1/chair +$4/table, $40 minimum, with delivery radius and damage-waiver qualifications. Verify their waiver treatment in a quote.</li>
+<li>Big Bounce Bros, Marysville: <a href="https://bigbouncebros.com/rentals/equipment/white-chairs/">white chairs $3</a>, <a href="https://bigbouncebros.com/rentals/equipment/white-lifetime-folding-table/">Lifetime 6ft tables $10</a>. Same furniture baskets <strong>$112 / $190</strong>, before checkout delivery and unverified placement charges. Its small popups are not equivalent to a commercial 20×20 frame tent.</li>
+<li><a href="https://snohomishchairrentals.com/rentals.html">Snohomish Chair Rentals, Arlington pickup</a>: basic chairs $3, fold-in-half 6ft tables $11 → <strong>$116 / $197</strong>. Their round is 48in, not 60in. Duration copy conflicts, so confirm rather than asserting identical terms.</li>
+</ul>
+<h2>Pricing and positioning recommendation</h2>
+<p>Use <strong>$4/padded resin chair</strong>, <strong>$14/6ft table</strong>, <strong>$18/60in round</strong>, and a <strong>$395 20×20 grass-install tent base</strong> in the mockup. Delivery/pickup allowance remains Tulalip $95 / Marysville $125 / Arlington $145; other areas quoted. Furniture placement is optional at $1.50/chair +$5/table. Tax, difficult access and special anchoring require a written quote.</p>
+<p>Our 24-person starter example: $395 tent +24×$4 +4×$14 +$95 delivery = <strong>$642 before tax</strong>, or <strong>$698</strong> with furniture placement. That is not a like-for-like undercut of the competitor's $779 forty-chair/round-table package. Our 40-person furniture basket is <strong>$258 before delivery</strong>, reflecting resin rather than basic seating. Do not advertise cheapest prices.</p>
+<p>Win with instant self-directed layouts, a visibly coordinated padded-chair fleet, honest seat counts, itemized scope and straightforward local service. Tulalip member-owned is authentic positioning; it is not official Tribal ownership, endorsement or preferred-vendor status. For Tribal purchasing, prepare accurate quotes, vendor paperwork, insurance evidence and named service contacts. No source here establishes which competitors currently hold Tulalip work.</p>
+<h2>Economics: labor is not free</h2>
+<p>Illustrative <strong>$642</strong> local package contribution, not a forecast: eight total crew-hours across installation/removal/loading at $30 = $240; vehicle/fuel allowance $45; cleaning $20; payment cost at assumed 3% = $19.26; replacement reserve 5% = $32.10. Remaining contribution <strong>$285.64</strong>, before fixed overhead, acquisition costs, tax and owner profit. Actual wages/insurance and processing fees must replace assumptions.</p>
+<p>At 12 crew-hours, contribution falls to <strong>$165.64</strong>. Recovering roughly $6,737–$7,487 in setup capital would take about <strong>24–27</strong> such bookings at the first assumption, or <strong>41–46</strong> at the slower one, before fixed overhead. This is why controlled local delivery, measured setup times and maintaining rates matter more than an attractive gross-revenue payback story.</p>
+<h2>Photography and handoff</h2>
+<p>The site now uses exact-model supplier reference images rather than generic item drawings. Tent photography is the manufacturer's installed example, not our completed job. Chair/table photos show the specified models. Consistent layout and white product stages provide coherence without altering construction or inventing an installed portfolio. The planner remains explicitly illustrative.</p>
+<p>Sources and unverified commercial reuse permissions are recorded in PRODUCT-PHOTOS.json. Supplier ownership is preserved; these are not claimed as First Canopy job photographs. Obtain written commercial-use permission or photograph the purchased trial items before business activation; no supplier has been contacted. That follow-up does not block the requested design mockup.</p></body></html>

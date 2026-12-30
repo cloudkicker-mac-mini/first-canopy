@@ -56,3 +56,6 @@ No payment processing, inventory calendar, customer database or backend is inclu
 - [Verification results](docs/VERIFICATION.md)
 
 The public preview is not evidence of an approved price list, inventory ownership, insurance, certification, Tribal endorsement or completed installations. The mockup uses standard estimated pricing and written-quote confirmation language, not internal launch-planning disclaimers. Actual production activation is separate from this preview.
+
+## Coordinated inventory research
+See [starter buy list](docs/STARTER-BUY-LIST.md), [printable owner report](docs/STARTER-BUY-LIST.pdf), [shopping CSV](docs/STARTER-BUY-LIST.csv) and [photo provenance](docs/PRODUCT-PHOTOS.json). Prices checked December29,2026; no goods purchased. Recommended starter stock differs from the mockup eventual full collection.

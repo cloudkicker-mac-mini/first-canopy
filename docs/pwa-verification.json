@@ -1,6 +1,6 @@
 {
-  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=bdf9bd886cfe",
-  "checkedAt": "2026-12-30T03:44:46.656Z",
+  "base": "http://127.0.0.1:4175/",
+  "checkedAt": "2026-12-30T04:03:17.103Z",
   "checks": [
     "Manifest scope/start and square branded icons resolve under project subpath",
     "Service worker installed and controls project scope",
@@ -53,19 +53,19 @@
     ],
     "icons": [
       {
-        "src": "assets/icon-192.bdf9bd886cfe.png",
+        "src": "assets/icon-192.bbcb1b0b4ce0.png",
         "sizes": "192x192",
         "type": "image/png",
         "purpose": "any"
       },
       {
-        "src": "assets/icon-512.bdf9bd886cfe.png",
+        "src": "assets/icon-512.bbcb1b0b4ce0.png",
         "sizes": "512x512",
         "type": "image/png",
         "purpose": "any"
       },
       {
-        "src": "assets/icon-maskable-512.bdf9bd886cfe.png",
+        "src": "assets/icon-maskable-512.bbcb1b0b4ce0.png",
         "sizes": "512x512",
         "type": "image/png",
         "purpose": "maskable"
@@ -74,25 +74,29 @@
   },
   "cacheEntries": [
     {
-      "key": "first-canopy-shell-bdf9bd886cfe",
+      "key": "first-canopy-shell-bbcb1b0b4ce0",
       "urls": [
-        "https://cloudkicker-mac-mini.github.io/first-canopy/",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/index.html",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/manifest.webmanifest",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/styles.bdf9bd886cfe.css",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/app.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/model.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/config.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/inquiry.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/mobile.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/plan-store.bdf9bd886cfe.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/apple-touch-icon.bdf9bd886cfe.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/hero-gathering.bdf9bd886cfe.webp",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-192.bdf9bd886cfe.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-512.bdf9bd886cfe.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-maskable-512.bdf9bd886cfe.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-green-gold.bdf9bd886cfe.webp",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-mark.bdf9bd886cfe.webp"
+        "http://127.0.0.1:4175/",
+        "http://127.0.0.1:4175/index.html",
+        "http://127.0.0.1:4175/manifest.webmanifest",
+        "http://127.0.0.1:4175/styles.bbcb1b0b4ce0.css",
+        "http://127.0.0.1:4175/app.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/model.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/config.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/inquiry.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/mobile.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/plan-store.bbcb1b0b4ce0.js",
+        "http://127.0.0.1:4175/assets/apple-touch-icon.bbcb1b0b4ce0.png",
+        "http://127.0.0.1:4175/assets/hero-gathering.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/icon-192.bbcb1b0b4ce0.png",
+        "http://127.0.0.1:4175/assets/icon-512.bbcb1b0b4ce0.png",
+        "http://127.0.0.1:4175/assets/icon-maskable-512.bbcb1b0b4ce0.png",
+        "http://127.0.0.1:4175/assets/logo-green-gold.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/logo-mark.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/products/celina-pinnacle-20x20.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/products/lifetime-22901.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/products/lifetime-280301.bbcb1b0b4ce0.webp",
+        "http://127.0.0.1:4175/assets/products/resin-chair-white.bbcb1b0b4ce0.webp"
       ]
     }
   ],
