@@ -1,0 +1,29 @@
+# Verification — December 29, 2026
+
+## Local checks
+
+- `npm test`: 9/9 tests pass, covering default/itemized pricing, round-table and placement rates, empty orders, separately quoted delivery, exact preset totals, selection-only share roundtrips, bounded query input, seating warnings and local calendar dates.
+- `npm run build`: passes; static output is in `dist/` with relative asset and module paths for the GitHub Pages project subpath.
+- JavaScript syntax check: passes.
+- Desktop Chrome and 390px mobile Chrome checked with Playwright. Eleven functional browser checks pass, with no page errors or failed asset requests.
+- Default estimate $630; 56-guest round-table selection $1,212; placement raises it to $1,331; switching to separately quoted delivery removes the $95 allowance and clearly requires a delivery quote.
+- Day/dusk, scene scale, quantity controls and reduced-motion behavior work. Mobile document has no horizontal overflow.
+- Valid contact/date/location form downloads a packet with real line breaks and explicitly states NOT SENT / NOT RESERVED. Contact fields are not persisted or included in share links. Past dates are rejected.
+
+## Independent review
+
+A separate reviewer ran tests/build and inspected runtime behavior. Two findings were resolved: a fit-success message at the 144-seat banquet-table limit, and occasion choices lacking visible differentiation. The revised scene has visible wedding/community details and a cap-aware fit message. Maximum quantities at 120% zoom fit the expanded scene framing.
+
+Reviewer approved the corrected implementation with no remaining functional blockers. Approved logo appears prominently in both header and footer. The white tent roof is solid by default; Peek inside explicitly switches to a labeled cutaway view.
+
+## Known launch limitations
+
+Reservation inbox is not configured. This is a request-planning preview, not a real inventory/booking/payment system. No customer submission is delivered by the site. Rates and inventory remain proposed, not approved or confirmed. The generated hero and illustrative scene styling are not proof of past work or promises of additional rental products.
+
+## Publication
+
+Deployment target: https://cloudkicker-mac-mini.github.io/first-canopy/
+
+Source: https://github.com/cloudkicker-mac-mini/first-canopy
+
+Public deployment verification will be added after GitHub Pages reports success and the hosted page is tested.
