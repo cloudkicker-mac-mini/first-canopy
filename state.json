@@ -1,7 +1,7 @@
 {
   "task": "Build First Canopy one-page website and event builder",
-  "stage": "publishing-mobile-pwa",
-  "nextStep": "Push verified mobile-first PWA and check public install/offline behavior",
+  "stage": "complete",
+  "nextStep": "Anthony reviews the mobile preview and provides reservation inbox, approved rates and available inventory before live booking",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -12,5 +12,20 @@
     "assets/logo-green-gold.png",
     "assets/hero-gathering.webp"
   ],
-  "timestamp": "2026-12-30T02:37:44.922986+00:00"
+  "timestamp": "2026-12-30T02:42:22.773394+00:00",
+  "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
+  "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
+  "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
+  "runtimeCommit": "1f5d95728578a33ab26a9df9f14e4aebea9eb418",
+  "verification": {
+    "unitTestsPassed": 13,
+    "publicMobileChecksPassed": 12,
+    "independentReview": "approved",
+    "physicalPhoneInstallation": "unverified"
+  },
+  "remainingBusinessSetup": [
+    "Monitored reservation inbox",
+    "Approved rates and verified inventory",
+    "Business operating readiness and booking terms"
+  ]
 }

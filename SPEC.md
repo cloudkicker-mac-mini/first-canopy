@@ -25,7 +25,12 @@ Capture contact name/email, optional phone, future local event date, location, o
 - GitHub Pages deployment and public URL checked after publishing, or exact blocker reported.
 - Docs include dated primary-source market research, business launch roadmap, pricing rationale, editable config and go-live requirements.
 
-## Mobile-first PWA steering — December29
-Anthony clarified phone leads are primary; the planner must feel native and fun, not just a responsive desktop page. Add a scene-first full-screen mobile studio with quick animated controls, thumb-reachable bottom sheet/tabs, persistent estimate/request action, safe-area support and readable44px targets. Retain marketing page and desktop compatibility. Use actual approvedlogo forappicons; no substitutes.
+## Mobile-first PWA requirements
 
-Add real web manifest, scoped serviceworker, offline shell/planning afterfirstvisit, savedselection-onlyplans, install prompt when supported and accurateSafari instructions. Standalone/app launch enters studio. No contactPII insavedplans/caches/sharelinks; no fakeoffline requestsend or booking. Testat390px, standaloneCSS, offline navigation/calculation/export, worker/manifest projectsubpath and updatedappassets.
+Phone leads are the priority. The primary planning experience is a full-screen, scene-first studio with quick animated controls, Guests/Rentals/Estimate tabs, a persistent estimate/request action, safe-area spacing and readable touch targets. Desktop and the one-page marketing site remain supported.
+
+Use the approved canopy symbol with readable live wordmark text in compact headers. Keep the full stacked logo large; use the symbol rather than miniature text in app icons and small decorative placements.
+
+Provide a real project-relative manifest, scoped service worker, offline public app shell after an online visit, private saved rental selections, honest installation guidance and a direct studio launch. Never cache or persist contact fields, or imply that an offline export sends a request or reserves stock.
+
+Verify the actual deployment subpath, 390px and 320px viewports, immediate guest/quantity feedback, request handoff, reduced motion, saved-plan privacy and offline reload/calculation. Physical phone installation remains a separate verification step.

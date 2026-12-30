@@ -1,0 +1,96 @@
+{
+  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/",
+  "checkedAt": "2026-12-30T02:39:35.638Z",
+  "checks": [
+    "Manifest scope/start and square branded icons resolve under project subpath",
+    "Service worker installed and controls project scope",
+    "390px studio keeps scene and persistent request action in viewport",
+    "Guest chip immediately arranges seats, tables, and suggested tent",
+    "Quick guests, auto-arrange, rental steps update scene and estimate immediately",
+    "Saved plans contain rental selections only",
+    "Request action exits studio to usable contact form",
+    "App launch URL opens directly into studio",
+    "Offline reload retains shell and working scene/calculator with explicit offline status",
+    "Quick controls remain usable with reduced motion",
+    "320px narrow viewport has no horizontal overflow",
+    "No page JavaScript errors during mobile/offline interactions"
+  ],
+  "geometry": {
+    "scene": {
+      "top": 116,
+      "bottom": 343.875,
+      "height": 227.875
+    },
+    "tabs": {
+      "top": 416.65625,
+      "bottom": 468.65625
+    },
+    "bottom": {
+      "top": 772,
+      "bottom": 844
+    },
+    "viewport": 844,
+    "overflow": false
+  },
+  "manifest": {
+    "id": "./",
+    "name": "First Canopy Event Studio",
+    "short_name": "First Canopy",
+    "description": "Plan your gathering with playful tents, tables and chairs. Save rental selections and prepare an event request.",
+    "start_url": "./?app=1",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f6f3e9",
+    "theme_color": "#080c0a",
+    "lang": "en-US",
+    "categories": [
+      "lifestyle",
+      "shopping"
+    ],
+    "icons": [
+      {
+        "src": "assets/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "assets/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+      },
+      {
+        "src": "assets/icon-maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "cacheEntries": [
+    {
+      "key": "first-canopy-shell-v3",
+      "urls": [
+        "https://cloudkicker-mac-mini.github.io/first-canopy/",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/styles.css",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/app.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/mobile.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/plan-store.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/model.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/config.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/manifest.webmanifest",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-green-gold.webp",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-mark.webp",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/hero-gathering.webp",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-192.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-512.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-maskable-512.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/apple-touch-icon.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/index.html"
+      ]
+    }
+  ],
+  "errors": [],
+  "limitation": "Installability assets and browser offline behavior tested; physical iOS/Android installation not tested."
+}

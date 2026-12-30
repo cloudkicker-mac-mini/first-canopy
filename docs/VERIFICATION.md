@@ -26,7 +26,7 @@ Deployment target: https://cloudkicker-mac-mini.github.io/first-canopy/
 
 Source: https://github.com/cloudkicker-mac-mini/first-canopy
 
-Public deployment verification will be added after GitHub Pages reports success and the hosted page is tested.
+Initial deployment succeeded and the public page passed eleven browser-flow checks. The mobile revision is verified below.
 
 ## Mobile-first PWA revision
 
@@ -37,3 +37,13 @@ Public deployment verification will be added after GitHub Pages reports success 
 - Cache inspection contains only allowlisted public app-shell resources. Saved plans contain normalized choices and timestamps, no customer form fields. Requests remain unsent drafts.
 - Independent reviewer approved mobile behavior, request handoff/focus restoration, saved-plan privacy, scoped caching, manifest/icons and offline reload. Physical iOS/Android home-screen installation is not verified.
 - First deployed version `7503f61` passed the original eleven functional browser checks on the public URL. The mobile/PWA revision is being published separately after these local checks.
+
+## Published mobile revision — verified
+
+- Runtime commit: `1f5d95728578a33ab26a9df9f14e4aebea9eb418`.
+- [GitHub Pages workflow](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52664366822): completed successfully.
+- [Public mobile studio](https://cloudkicker-mac-mini.github.io/first-canopy/?app=1): reachable; manifest HTTP200.
+- Twelve browser checks passed against the public URL, including real service-worker control, offline reload and calculation, immediate guest-chip arrangement, request handoff, private saved plans and no JavaScript errors.
+- Public browser-check timestamp: 2026-12-30T02:39:35.638Z.
+- Responsive header and studio screenshots are retained in `docs/screenshots/`.
+- Reservation destination is still unconfigured. Pricing/inventory require owner approval before live booking. Physical iOS/Android installation remains unverified.
