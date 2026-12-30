@@ -1,7 +1,7 @@
 {
   "task": "Fix opaque black footer logo background",
-  "stage": "footer-brand-verified",
-  "nextStep": "Publish and verify corrected footer on GitHub Pages",
+  "stage": "complete",
+  "nextStep": "Owner reviews clean footer logo",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,11 +14,11 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:20:27.601814+00:00",
+  "timestamp": "2026-12-30T04:21:27.769440+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "bab239248b94d4724408c4d73530de5910841952",
+  "runtimeCommit": "8d4c5d9bf058b96c26b0126c76a768a8e8778368",
   "verification": {
     "unitTestsPassed": 22,
     "publicMobileChecksPassed": 16,
@@ -55,5 +55,5 @@
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
   ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=ca4d1e414f27"
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=55b30737f701"
 }
