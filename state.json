@@ -1,7 +1,7 @@
 {
   "task": "Unify First Canopy symbol and lettering into proportion-locked logo assets",
-  "stage": "unified-lockups-verified",
-  "nextStep": "Push preview and verify cohesive header/footer assets live",
+  "stage": "complete",
+  "nextStep": "Owner reviews cohesive horizontal/stacked logos",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,11 +14,11 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:25:54.427219+00:00",
+  "timestamp": "2026-12-30T04:27:11.250244+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "8d4c5d9bf058b96c26b0126c76a768a8e8778368",
+  "runtimeCommit": "8fda360e78aca1d7de156d56c68b7a050e470814",
   "verification": {
     "unitTestsPassed": 22,
     "publicMobileChecksPassed": 16,
@@ -55,5 +55,5 @@
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
   ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=55b30737f701"
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=9c7b28cf601a"
 }
