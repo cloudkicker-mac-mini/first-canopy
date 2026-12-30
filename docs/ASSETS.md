@@ -21,3 +21,6 @@ Anthony rejected the high-peak look. Current gable C15Y20X20 image is a manufact
 
 ## Unified lockups — December29,2026
 Header/footer use self-contained transparent SVG lockups embedding the unchanged approved canopy bitmap with tightly spaced lettering. Horizontal and stacked variants maintain internal proportions as single assets; no generative artwork edits. Avoid separately spacing the symbol/name/descriptor again.320/390/1440 rendered and inspected, all images decode and no pageoverflow.
+
+## Deliberate overlap and negative space
+Canopy now overlaps the wordmark more strongly. SVG luminance masks remove artwork around letter outlines (7unitname/5unitdescriptor strokes) to create genuinely transparent clearance rather than background-colored patches. Approved canopy bitmap/colors remain unchanged;320/390/1440 logo rendering inspected.

@@ -1,7 +1,7 @@
 {
-  "task": "Add organic overlap and plane break to logo lockups",
-  "stage": "complete",
-  "nextStep": "Owner reviews canopy breaking lettering plane",
+  "task": "Make canopy overlap deliberate with transparent negative-space letter clearance",
+  "stage": "negative-space-logo-verified",
+  "nextStep": "Publish larger overlap with transparent letter knockouts",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:30:23.003879+00:00",
+  "timestamp": "2026-12-30T04:32:40.879458+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "4f447c39a6f8",
+  "release": "cd58b75b931f",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
