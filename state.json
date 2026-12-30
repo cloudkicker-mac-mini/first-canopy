@@ -1,7 +1,7 @@
 {
-  "task": "Remove redundant Build header and relocate Save to scene toolbar",
-  "stage": "complete",
-  "nextStep": "Owner reviews Build without redundant header",
+  "task": "Place Guests/Rentals/Estimate at top and integrate view controls into scene",
+  "stage": "canvas-controls-verified",
+  "nextStep": "Publish top planner navigation and canvas-integrated controls",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:43:53.477181+00:00",
+  "timestamp": "2026-12-30T04:47:31.060206+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
