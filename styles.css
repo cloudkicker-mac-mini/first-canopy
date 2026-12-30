@@ -36,3 +36,6 @@
 
 /* Footer lockup: approved transparent canopy, crisp live lettering, no opaque plate. */
 footer .footer-brand{display:flex;flex:0 0 auto;flex-direction:column;align-items:center;width:min(300px,100%);gap:0;background:transparent;text-align:center}footer .footer-brand-mark{width:240px;max-width:85%;height:auto;object-fit:contain}footer .footer-brand-name{display:block;color:var(--ivory);font-family:var(--display);font-size:32px;font-weight:850;line-height:1.08;letter-spacing:-.045em;white-space:nowrap}footer .footer-brand-descriptor{display:block;margin-top:5px;color:var(--gold);font-size:13px;font-weight:700;line-height:1.35;letter-spacing:.24em} @media(max-width:900px){footer .footer-brand{margin:0 auto 18px}footer .footer-brand-name{font-size:clamp(26px,7.8vw,32px)}}
+
+/* Single, proportion-locked logo assets: compact spacing travels with the brand. */
+.site-header .wordmark{gap:0}.site-header .brand-lockup-horizontal{width:224px;height:auto;max-width:none;flex:none}footer .footer-brand{gap:0}footer .brand-lockup-stacked{width:300px;height:auto;max-width:100%;display:block}@media(max-width:900px){.site-header .brand-lockup-horizontal{width:208px}.site-header{gap:8px}}@media(max-width:360px){.site-header .brand-lockup-horizontal{width:182px}.site-header .nav-cta{padding:10px 11px}.site-header{gap:6px}}

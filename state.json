@@ -1,7 +1,7 @@
 {
-  "task": "Fix opaque black footer logo background",
-  "stage": "complete",
-  "nextStep": "Owner reviews clean footer logo",
+  "task": "Unify First Canopy symbol and lettering into proportion-locked logo assets",
+  "stage": "unified-lockups-verified",
+  "nextStep": "Push preview and verify cohesive header/footer assets live",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:21:27.769440+00:00",
+  "timestamp": "2026-12-30T04:25:54.427219+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "55b30737f701",
+  "release": "9c7b28cf601a",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",

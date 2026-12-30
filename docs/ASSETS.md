@@ -18,3 +18,6 @@ The Collection uses CELINA Pinnacle C08Y20X20, CY-RFWT white padded-resin chairs
 
 ## Superseding modern frame/linen direction
 Anthony rejected the high-peak look. Current gable C15Y20X20 image is a manufacturer render, not an installation photograph. CV Linens90x132/120in white supplier staging shows default dressed appearance; underlying table SKU is not established. Bare Lifetime model images remain available. See PRODUCT-PHOTOS.json; do not fabricate color-variant photographs.
+
+## Unified lockups — December29,2026
+Header/footer use self-contained transparent SVG lockups embedding the unchanged approved canopy bitmap with tightly spaced lettering. Horizontal and stacked variants maintain internal proportions as single assets; no generative artwork edits. Avoid separately spacing the symbol/name/descriptor again.320/390/1440 rendered and inspected, all images decode and no pageoverflow.
