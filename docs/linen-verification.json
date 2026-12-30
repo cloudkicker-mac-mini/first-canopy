@@ -1,0 +1,16 @@
+{
+  "base": "http://127.0.0.1:4175/",
+  "checks": [
+    "White covers default on, four real SVG drapes and separate $40 charge",
+    "Forest selection immediately recolors table drapes",
+    "Saved plans retain cover choice and color",
+    "Bare-table option removes drapes and all linen fees",
+    "Re-enabling remembers color; round cloths use distinct $12 rate",
+    "Estimate and request summary carry chosen linens",
+    "Shared bare-table choice round-trips explicitly",
+    "Shared ivory choice restores visually",
+    "Offline planner retains usable linen controls and colored drapes",
+    "No browser JavaScript errors"
+  ],
+  "errors": []
+}

@@ -13,7 +13,7 @@
     {
       "name": "New HTML identifies complete immutable release",
       "pass": true,
-      "detail": "4630d6462f96"
+      "detail": "8df810a4dd12"
     },
     {
       "name": "Warm cached upgrade fixes header",
@@ -29,8 +29,8 @@
       "name": "Runtime graph is fingerprinted",
       "pass": true,
       "detail": [
-        "http://127.0.0.1:4176/first-canopy/styles.4630d6462f96.css",
-        "http://127.0.0.1:4176/first-canopy/app.4630d6462f96.js"
+        "http://127.0.0.1:4176/first-canopy/styles.8df810a4dd12.css",
+        "http://127.0.0.1:4176/first-canopy/app.8df810a4dd12.js"
       ]
     },
     {
@@ -38,62 +38,62 @@
       "pass": true,
       "detail": [
         {
-          "path": "app.4630d6462f96.js",
+          "path": "app.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "mobile.4630d6462f96.js",
+          "path": "config.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "config.4630d6462f96.js",
+          "path": "mobile.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "inquiry.4630d6462f96.js",
+          "path": "model.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "model.4630d6462f96.js",
+          "path": "inquiry.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "plan-store.4630d6462f96.js",
+          "path": "plan-store.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "app.4630d6462f96.js",
+          "path": "app.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "model.4630d6462f96.js",
+          "path": "model.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "config.4630d6462f96.js",
+          "path": "config.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "inquiry.4630d6462f96.js",
+          "path": "inquiry.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "mobile.4630d6462f96.js",
+          "path": "mobile.8df810a4dd12.js",
           "release": "new",
           "status": 200
         },
         {
-          "path": "plan-store.4630d6462f96.js",
+          "path": "plan-store.8df810a4dd12.js",
           "release": "new",
           "status": 200
         }
@@ -163,12 +163,12 @@
       "status": 200
     },
     {
-      "path": "model.js",
+      "path": "plan-store.js",
       "release": "old",
       "status": 200
     },
     {
-      "path": "plan-store.js",
+      "path": "model.js",
       "release": "old",
       "status": 200
     },
@@ -193,17 +193,17 @@
       "status": 200
     },
     {
+      "path": "assets/icon-maskable-512.png",
+      "release": "old",
+      "status": 200
+    },
+    {
       "path": "assets/icon-192.png",
       "release": "old",
       "status": 200
     },
     {
       "path": "assets/icon-512.png",
-      "release": "old",
-      "status": 200
-    },
-    {
-      "path": "assets/icon-maskable-512.png",
       "release": "old",
       "status": 200
     },
@@ -223,62 +223,62 @@
       "status": 200
     },
     {
-      "path": "styles.4630d6462f96.css",
+      "path": "app.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "app.4630d6462f96.js",
+      "path": "styles.8df810a4dd12.css",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-green-gold.4630d6462f96.webp",
+      "path": "assets/logo-green-gold.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/celina-pinnacle-20x20.4630d6462f96.webp",
+      "path": "assets/products/celina-gable-20x20.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-mark.4630d6462f96.webp",
+      "path": "assets/logo-mark.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/resin-chair-white.4630d6462f96.webp",
+      "path": "assets/products/resin-chair-white.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "mobile.4630d6462f96.js",
+      "path": "config.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "config.4630d6462f96.js",
+      "path": "mobile.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "inquiry.4630d6462f96.js",
+      "path": "model.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "model.4630d6462f96.js",
+      "path": "inquiry.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "plan-store.4630d6462f96.js",
+      "path": "plan-store.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-192.4630d6462f96.png",
+      "path": "assets/icon-192.8df810a4dd12.png",
       "release": "new",
       "status": 200
     },
@@ -303,92 +303,102 @@
       "status": 200
     },
     {
-      "path": "styles.4630d6462f96.css",
+      "path": "styles.8df810a4dd12.css",
       "release": "new",
       "status": 200
     },
     {
-      "path": "app.4630d6462f96.js",
+      "path": "app.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "model.4630d6462f96.js",
+      "path": "model.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "config.4630d6462f96.js",
+      "path": "config.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "inquiry.4630d6462f96.js",
+      "path": "inquiry.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "mobile.4630d6462f96.js",
+      "path": "mobile.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "plan-store.4630d6462f96.js",
+      "path": "plan-store.8df810a4dd12.js",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/apple-touch-icon.4630d6462f96.png",
+      "path": "assets/apple-touch-icon.8df810a4dd12.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/hero-gathering.4630d6462f96.webp",
+      "path": "assets/hero-gathering.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-192.4630d6462f96.png",
+      "path": "assets/icon-192.8df810a4dd12.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-512.4630d6462f96.png",
+      "path": "assets/icon-512.8df810a4dd12.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/icon-maskable-512.4630d6462f96.png",
+      "path": "assets/logo-green-gold.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-green-gold.4630d6462f96.webp",
+      "path": "assets/logo-mark.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/logo-mark.4630d6462f96.webp",
+      "path": "assets/icon-maskable-512.8df810a4dd12.png",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/celina-pinnacle-20x20.4630d6462f96.webp",
+      "path": "assets/products/celina-gable-20x20.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/lifetime-22901.4630d6462f96.webp",
+      "path": "assets/products/resin-chair-white.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/lifetime-280301.4630d6462f96.webp",
+      "path": "assets/products/lifetime-22901.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },
     {
-      "path": "assets/products/resin-chair-white.4630d6462f96.webp",
+      "path": "assets/products/lifetime-280301.8df810a4dd12.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/tablecloth-banquet-white.8df810a4dd12.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/products/tablecloth-round-white.8df810a4dd12.webp",
       "release": "new",
       "status": 200
     },

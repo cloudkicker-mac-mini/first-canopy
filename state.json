@@ -1,7 +1,7 @@
 {
-  "task": "Select a coordinated budget-conscious rental inventory and integrate exact product photography into the mockup",
-  "stage": "complete",
-  "nextStep": "Owner reviews staged procurement plan and photographed preview; no purchases authorized",
+  "task": "Replace pointed tent with modern gable frame tent and add default colored tablecloths",
+  "stage": "verified-ready-to-publish",
+  "nextStep": "Push established GitHub Pages preview; verify release and deliver revised procurement attachments",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:06:00.107743+00:00",
+  "timestamp": "2026-12-30T04:15:10.160576+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -36,7 +36,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "4630d6462f96",
+  "release": "ca4d1e414f27",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",

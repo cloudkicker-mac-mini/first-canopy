@@ -15,3 +15,6 @@ The owner rejected shrinking the full stacked logo into the header because its d
 
 ## Exact-product collection — 2026-12-29
 The Collection uses CELINA Pinnacle C08Y20X20, CY-RFWT white padded-resin chairs, Lifetime22901 and280301 supplier reference photographs. See PRODUCT-PHOTOS.json for source URLs, scope and commercial-permission status. No invented owned-stock or FirstCanopyjob photographs. Source tent image is386px; display capped at native width. AIstoryphoto removed from rendered page.
+
+## Superseding modern frame/linen direction
+Anthony rejected the high-peak look. Current gable C15Y20X20 image is a manufacturer render, not an installation photograph. CV Linens90x132/120in white supplier staging shows default dressed appearance; underlying table SKU is not established. Bare Lifetime model images remain available. See PRODUCT-PHOTOS.json; do not fabricate color-variant photographs.

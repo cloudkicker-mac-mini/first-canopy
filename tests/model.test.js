@@ -1,9 +1,9 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {estimate,DEFAULT,PRESETS,normalize,shareQuery,parseQuery,warnings,localDate}from'../model.js';
-test('default itemized estimate includes delivery, not taxes',()=>{const e=estimate(DEFAULT);assert.equal(e.total,642);assert.equal(e.lines.reduce((n,l)=>n+l.amount,0),e.total);assert.equal(e.seats,24);});
-test('placement and round tables use their distinct rates',()=>assert.equal(estimate({...DEFAULT,tables:3,tableType:'round',placement:true}).total,691));
+test('default itemized estimate includes delivery, not taxes',()=>{const e=estimate(DEFAULT);assert.equal(e.total,682);assert.equal(e.lines.reduce((n,l)=>n+l.amount,0),e.total);assert.equal(e.seats,24);});
+test('placement and round tables use their distinct rates',()=>assert.equal(estimate({...DEFAULT,tables:3,tableType:'round',placement:true}).total,727));
 test('empty cart has no delivery charge',()=>{const e=estimate({...DEFAULT,chairs:0,tables:0,tent:'none'});assert.equal(e.total,0);assert.equal(e.empty,true);});
-test('other area never silently gets normal delivery',()=>{const e=estimate({...DEFAULT,area:'Other'});assert.equal(e.total,547);assert.equal(e.deliveryQuoted,true);});
-test('presets match their exact builder totals',()=>assert.deepEqual(PRESETS.map(p=>estimate({...DEFAULT,...p}).total),[642,948,1240]));
+test('other area never silently gets normal delivery',()=>{const e=estimate({...DEFAULT,area:'Other'});assert.equal(e.total,587);assert.equal(e.deliveryQuoted,true);});
+test('presets match their exact builder totals',()=>assert.deepEqual(PRESETS.map(p=>estimate({...DEFAULT,...p}).total),[682,1018,1324]));
 test('share state roundtrips without storing contact data',()=>{const s={...DEFAULT,placement:true,tableType:'round',light:'dusk'};assert.deepEqual(parseQuery(shareQuery({...s,email:'private@example.com'})),s);assert.ok(!shareQuery({...s,email:'private@example.com'}).includes('private'));});
 test('untrusted query values bounded and validated',()=>{const s=normalize({chairs:9999,tables:-2,tent:'bad',guests:'NaN',scale:100});assert.equal(s.chairs,160);assert.equal(s.tables,0);assert.equal(s.tent,'20x20');assert.equal(s.guests,24);assert.equal(s.scale,1);});
 test('seating and tent capacity warnings are independent',()=>assert.equal(warnings({...DEFAULT,guests:100}).length,3));

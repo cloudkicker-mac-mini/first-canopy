@@ -43,3 +43,6 @@ Verify the actual deployment subpath, 390px and 320px viewports, immediate guest
 - Build is the calculator workspace, with natural scrolling and usable controls on short phone viewports; no tiny independently scrolling control pane.
 - Persistent estimate/request action sits above the bottom navigation without obscuring inputs. Explore, Collection and Saved remain usable from Build.
 - Rental selections survive view switches. Saved-plan privacy, offline planning and honest request behavior remain unchanged.
+
+## Modern frame and default linens revision — December 29, 2026
+Replace high-peak scene/collection with straight-ridge gable frame CELINA C15Y20X20. Default tableCover=true and linenColor=white; support ivory/black/forest and bare option. Bill10rect/12round pertable only when enabled/tables>0. Scene drapes/color change immediately. Validated selection state survives saved/share/offline/request and legacy plans normalize safely. Keep four-destination nav visible Build; default Explore/no app button. Source product render labelled accurately, dressed supplier examples distinguish from bare Lifetime model gallery. Update procurement PDF/CSV and publish verified review mockup; no equipment purchases.

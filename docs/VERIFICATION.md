@@ -83,3 +83,8 @@ GitHub preview update succeeded: runtime f5011b0e9c46a17fa36db733c7a493e3c0145b0
 
 ## Product collection and procurement — December29,2026
 16/16 unit tests,16/16 phone/offline checks and6/6quote-flow checks passed locally. Chrome DevTools inspected actual390px Collection DOM, screenshot, console and image/script network requests: no JS errors or missing referenced product assets. Independent WebKit320px gallery/keyboard-focus check passed; Chrome320/390/1440 no horizontal overflow. Real-device installation not tested. Independent research review verified exact CELINA model/warranty and procurement arithmetic; product-photo provenance and unverified commercial-use rights documented.
+
+## Modern frame and default linens — December29,2026
+22 unit tests,16 mobile/offline checks,6 quote-flow checks,10 targeted linen-browser checks and10 seeded cached-upgrade checks pass locally. Targeted checks verify defaultwhite covers/separate40charge,forestactualSVGdrapes,baretogglefees,roundrate,saved/share/offline/requeststate. Chrome DevTools390 screenshot/DOM/console/network inspected;noerrors/missingassets. Mobile320/390visualgallery+8postgable/2plane roof checked. Finalrelease ca4d1e414f27 includes scopedbutton-onlycolorstateupdate.
+
+Independent review approved: WebKit320dockhit/white/ivory/black/forest/bare/roundprice/share/emailcarrythrough andsixgalleryviews;math5759goods/8709–9459allowances/682dresseddefault/738placementverified. No blockers.

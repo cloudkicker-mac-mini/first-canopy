@@ -5,10 +5,10 @@
   "processing": "Downloaded, converted/resized to WebP only; no generative alterations, watermark removal or background fabrication",
   "images": [
     {
-      "file": "assets/products/celina-pinnacle-20x20.webp",
-      "model": "CELINA Pinnacle C08Y20X20 white20x20 complete",
-      "source": "https://cdn11.bigcommerce.com/s-12b4e7vdx4/images/stencil/1280x1280/products/4364/46189/celina-tent-20-x-20-pinnacle-series-high-peak-frame-tent-cross-cable-marquee-complete__37663.1788437257.jpg?c=1",
-      "note": "Manufacturer installed example of selected tent; not a FirstCanopy job"
+      "file": "assets/products/celina-gable-20x20.webp",
+      "model": "CELINA Classic GableC15Y20X20",
+      "source": "https://cdn11.bigcommerce.com/s-12b4e7vdx4/images/stencil/1280x1280/products/4486/40575/20-x-20-classic-series-gable-end-frame-tent-1-piece-tent-top-complete__25971.1788432680.jpg?c=1",
+      "note": "Manufacturer product render;not job photography"
     },
     {
       "file": "assets/products/resin-chair-white.webp",
@@ -27,6 +27,18 @@
       "model": "Lifetime280301",
       "source": "https://images.thdstatic.com/productImages/1f7ffaf7-eaa3-4568-835f-9aeb2df8236c/svn/white-lifetime-folding-tables-280301-64_1000.jpg",
       "note": "Phase2 recommended roundtable"
+    },
+    {
+      "file": "assets/products/tablecloth-banquet-white.webp",
+      "model": "90\"x132\" Rectangular Premium Polyester Tablecloth (Square Corners) - White",
+      "source": "https://cdn.shopify.com/s/files/1/0042/0390/5136/files/White-90x132-Rectangular-Tablecloth-Square-Corners-Premium-Polyester-full-view.png?v=1761922157",
+      "note": "Supplier staged coverimage;hidden tablemodelnotverified;defaultwhiteonlyphotograph"
+    },
+    {
+      "file": "assets/products/tablecloth-round-white.webp",
+      "model": "Premium Polyester 120\" Round Tablecloth - White",
+      "source": "https://cdn.shopify.com/s/files/1/0042/0390/5136/products/Polyester-Round-Tablecloth-White_c8309fe7-3af9-4eb9-942d-03e68aa54ce5.jpg?v=1744749197",
+      "note": "Supplier staged coverimage;hidden tablemodelnotverified;defaultwhiteonlyphotograph"
     }
   ]
 }
