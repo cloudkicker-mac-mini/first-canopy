@@ -1,7 +1,7 @@
 {
-  "task": "Increase canopy-wordmark overlap substantially",
-  "stage": "complete",
-  "nextStep": "Owner reviews bolder overlapping canopy",
+  "task": "Replace bottom-navigation Unicode glyphs with Keenicons outline vectors",
+  "stage": "keenicons-verified",
+  "nextStep": "Publish verified vector navigation icons",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:35:46.517011+00:00",
+  "timestamp": "2026-12-30T04:37:59.709870+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "ebffcfeae99e",
+  "release": "5daaff73f293",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",

@@ -24,3 +24,6 @@ Header/footer use self-contained transparent SVG lockups embedding the unchanged
 
 ## Deliberate overlap and negative space
 Canopy now overlaps the wordmark more strongly. SVG luminance masks remove artwork around letter outlines (7unitname/5unitdescriptor strokes) to create genuinely transparent clearance rather than background-colored patches. Approved canopy bitmap/colors remain unchanged;320/390/1440 logo rendering inspected.
+
+## Navigation icons
+Bottom navigation uses actual Keenicons Outline glyphs:compass,design-2,category,heart.Extracted unchanged vector outlines from the existing authorized Metronic library (keenicons-outline.svg),normalized via font baseline transform into inline SVG.No emoji substitutes,third-partyCDN,fontdownload or additionalruntime dependency.Labelsandactive states remain accessible.

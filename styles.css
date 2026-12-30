@@ -39,3 +39,6 @@ footer .footer-brand{display:flex;flex:0 0 auto;flex-direction:column;align-item
 
 /* Single, proportion-locked logo assets: compact spacing travels with the brand. */
 .site-header .wordmark{gap:0}.site-header .brand-lockup-horizontal{width:224px;height:auto;max-width:none;flex:none}footer .footer-brand{gap:0}footer .brand-lockup-stacked{width:300px;height:auto;max-width:100%;display:block}@media(max-width:900px){.site-header .brand-lockup-horizontal{width:208px}.site-header{gap:8px}}@media(max-width:360px){.site-header .brand-lockup-horizontal{width:182px}.site-header .nav-cta{padding:10px 11px}.site-header{gap:6px}}
+
+/* Local Keenicons outline glyphs: identical geometry and no emoji/font fallback. */
+.mobile-dock .nav-keenicon{display:block;width:26px;height:26px;flex:none;margin:0 auto 3px;color:inherit;pointer-events:none}.mobile-dock [aria-current=page] .nav-keenicon{color:var(--ivory)}
