@@ -42,3 +42,6 @@ footer .footer-brand{display:flex;flex:0 0 auto;flex-direction:column;align-item
 
 /* Local Keenicons outline glyphs: identical geometry and no emoji/font fallback. */
 .mobile-dock .nav-keenicon{display:block;width:26px;height:26px;flex:none;margin:0 auto 3px;color:inherit;pointer-events:none}.mobile-dock [aria-current=page] .nav-keenicon{color:var(--ivory)}
+
+/* Build starts with useful scene controls; navigation already lives in the bottom dock. */
+.studio-open .studio-tabs{top:env(safe-area-inset-top,0px);scroll-margin-top:0}.studio-open .studio-toolbar{padding:8px 12px;min-height:52px;gap:8px}.studio-open .studio-toolbar .live-label{display:none}.studio-toolbar #save-plan{min-height:44px;min-width:52px;padding:8px 12px;border:1px solid #8ca176;border-radius:14px;background:#153c30;color:#f5f3e9;font-size:13px;font-weight:600;flex:none}.studio-open .scene-controls{display:flex;gap:5px;justify-content:flex-end;flex:1}.studio-open .scene-controls button{font-size:12px;padding:8px;min-height:44px;white-space:nowrap}

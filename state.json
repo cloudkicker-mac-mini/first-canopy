@@ -1,7 +1,7 @@
 {
-  "task": "Replace bottom-navigation Unicode glyphs with Keenicons outline vectors",
-  "stage": "complete",
-  "nextStep": "Owner reviews Keenicons navigation",
+  "task": "Remove redundant Build header and relocate Save to scene toolbar",
+  "stage": "barless-build-verified",
+  "nextStep": "Publish compact Build with Save in scene toolbar",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:38:57.932719+00:00",
+  "timestamp": "2026-12-30T04:42:35.435780+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "5daaff73f293",
+  "release": "066288467454",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
