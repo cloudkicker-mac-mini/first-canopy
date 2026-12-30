@@ -1,7 +1,7 @@
 {
   "task": "Finish customer-facing First Canopy mockup",
-  "stage": "publishing-final-mockup-preview",
-  "nextStep": "Verify GitHub preview and send updated link",
+  "stage": "complete",
+  "nextStep": "Anthony reviews finished customer-facing mockup on GitHub preview",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,11 +14,11 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T03:43:42.091571+00:00",
+  "timestamp": "2026-12-30T03:44:58.314983+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "8d1d1bd75f007e090a87d164b365f774d9b50ed3",
+  "runtimeCommit": "f5011b0e9c46a17fa36db733c7a493e3c0145b04",
   "verification": {
     "unitTestsPassed": 16,
     "publicMobileChecksPassed": 16,
@@ -27,7 +27,8 @@
     "builtPwaChecksPassed": 16,
     "seededCacheUpgradeChecksPassed": 10,
     "chromeDevTools": "snapshot,console,network,geometry,screenshot verified",
-    "quoteMockupChecksPassed": 6
+    "quoteMockupChecksPassed": 6,
+    "publicQuoteMockupChecksPassed": 6
   },
   "diagnosis": {
     "reproduced": "old7503f61 CSS with1f5d957 HTML",

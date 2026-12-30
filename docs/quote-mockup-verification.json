@@ -1,0 +1,14 @@
+{
+  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=bdf9bd886cfe",
+  "checks": [
+    "No internal launch-planning language in customer-visible copy",
+    "Chosen domain and email used in final mockup",
+    "Full itemized request and notes prepared for chosen mockup email with correct percent encoding",
+    "Quote action does not force a file download",
+    "Email handoff and fallback controls clear; no sent or booking claim",
+    "No stored contact details or JavaScript errors"
+  ],
+  "errors": [],
+  "emailSent": false,
+  "externalEmailLaunch": "stubbed"
+}

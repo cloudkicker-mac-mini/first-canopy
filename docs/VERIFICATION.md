@@ -78,3 +78,5 @@ Published runtime `8d1d1bd75f007e090a87d164b365f774d9b50ed3`; [Pages run52668387
 Scope clarified by Anthony: update the GitHub preview as a finished-looking website using firstcanopyrental.com / hello@firstcanopyrental.com. This is not production domain/mail/business activation. Internal launch-planning/proposed-inventory messages are removed; ordinary estimate and written-quote language remains.
 
 Release bdf9bd886cfe:16 unit tests and6 quote-flow browser checks pass. Independent WebKit320/390 copy/layout/privacy review approved; mailto subject/body percent-encoding corrected. The quote demonstration includes the full plan and notes without a forced download, with Copy/Save/Open-email fallbacks. The external email-app launch was stubbed for browser QA; no email was sent and no booking was made.
+
+GitHub preview update succeeded: runtime f5011b0e9c46a17fa36db733c7a493e3c0145b04, [Pages run52673311929](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52673311929). Public HTML confirms bdf9bd886cfe and chosen contact identity.16 PWA checks and6 quote-demonstration browser checks also pass against the public preview. No external email was sent.
