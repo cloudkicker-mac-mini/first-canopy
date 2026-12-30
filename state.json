@@ -1,7 +1,7 @@
 {
   "task": "Build First Canopy one-page website and event builder",
-  "stage": "publishing-explore-build",
-  "nextStep": "Verify published release and send Anthony the preview link",
+  "stage": "complete",
+  "nextStep": "Anthony reviews Explore/Build preview; business inbox and approved rates/inventory remain for launch",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,14 +14,14 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T03:07:44.038323+00:00",
+  "timestamp": "2026-12-30T03:09:07.525865+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "0dd252b94cf025bf71aac1a2ffc3bb5308b446f5",
+  "runtimeCommit": "8d1d1bd75f007e090a87d164b365f774d9b50ed3",
   "verification": {
     "unitTestsPassed": 13,
-    "publicMobileChecksPassed": 12,
+    "publicMobileChecksPassed": 16,
     "independentReview": "WebKit320x568/390x700/844 approved; sticky estimate jump has25px clearance after correction",
     "physicalPhoneInstallation": "unverified",
     "builtPwaChecksPassed": 16,

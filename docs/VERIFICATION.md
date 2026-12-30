@@ -70,3 +70,5 @@ Publication: runtime commit `0dd252b94cf025bf71aac1a2ffc3bb5308b446f5`, [success
 - Chrome DevTools MCP measured the prior control panel at94.6px high and hidden dock. New workspace uses ordinary document scrolling, with a540px natural-content panel at320px, not a forced tiny scroll box. Snapshot/console/network checked.
 - Independent WebKit review approved320×568,390×700 and390×844. Sticky estimate-jump underlap was corrected: Chrome geometry now places its title25px below the sticky tabs at320px.
 - Open-air selections stay open-air when guest count changes. Saved plans remain selection-only; offline estimates and unsent request behavior remain intact. Physical-device installation remains unverified.
+
+Published runtime `8d1d1bd75f007e090a87d164b365f774d9b50ed3`; [Pages run52668387617 succeeded](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52668387617). Public HTML confirms release634d2441ee2e. All16 mobile/PWA checks pass against the public URL at2026-12-30T03:08:39.614Z, with no JavaScript errors.
