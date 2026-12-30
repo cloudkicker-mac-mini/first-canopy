@@ -22,3 +22,7 @@ Owner steering, December 29, 2026: most leads will come from phones. The primary
 ## Verification boundary
 
 Browser emulation can verify mobile viewport behavior, manifest resolution, service-worker control, offline reload and local interactions. It does not prove installation on a physical iPhone or Android device. Report that distinction clearly.
+
+## Atomic release updates
+
+The build fingerprints the runtime graph, including CSS, every ES module and referenced images. New HTML cannot reuse a prior release's stylesheet URL. The worker installs the complete public shell with HTTP-cache bypass before activation, retains recent shells for existing tabs, and falls back to its own paired HTML offline. User form values are never cached. A controlled test seeds the actual old-CSS/new-HTML failure, then upgrades online and reloads offline; this is separate from clean-browser testing.

@@ -1,0 +1,352 @@
+{
+  "checks": [
+    {
+      "name": "Reproduced old-cache logo defect",
+      "pass": true,
+      "detail": {
+        "x": 19.5,
+        "y": -17.21875,
+        "width": 270.90625,
+        "height": 135.453125
+      }
+    },
+    {
+      "name": "New HTML identifies complete immutable release",
+      "pass": true,
+      "detail": "dc2f2bb28cb2"
+    },
+    {
+      "name": "Warm cached upgrade fixes header",
+      "pass": true,
+      "detail": {
+        "x": 19.5,
+        "y": 16.5,
+        "width": 56,
+        "height": 42
+      }
+    },
+    {
+      "name": "Runtime graph is fingerprinted",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:4176/first-canopy/styles.dc2f2bb28cb2.css",
+        "http://127.0.0.1:4176/first-canopy/app.dc2f2bb28cb2.js"
+      ]
+    },
+    {
+      "name": "All newly fetched module URLs use one release",
+      "pass": true,
+      "detail": [
+        {
+          "path": "app.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "config.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "mobile.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "model.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "plan-store.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "app.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "model.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "config.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "mobile.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        },
+        {
+          "path": "plan-store.dc2f2bb28cb2.js",
+          "release": "new",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "name": "Unrelated browser state survives upgrade",
+      "pass": true
+    },
+    {
+      "name": "No phone horizontal overflow",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Latest release opens offline",
+      "pass": true
+    },
+    {
+      "name": "Offline app initializes event scene",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No missing same-origin deployed assets",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "requests": [
+    {
+      "path": "index.html",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "styles.css",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "app.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-mark.webp",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-green-gold.webp",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "mobile.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "config.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "model.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "plan-store.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/hero-gathering.webp",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "sw.js",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "manifest.webmanifest",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-maskable-512.png",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-192.png",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-512.png",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "assets/apple-touch-icon.png",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "old",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "styles.dc2f2bb28cb2.css",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "app.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-green-gold.dc2f2bb28cb2.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-mark.dc2f2bb28cb2.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "config.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "mobile.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "model.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "plan-store.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-192.dc2f2bb28cb2.png",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "sw.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "manifest.webmanifest",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "app.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "styles.dc2f2bb28cb2.css",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "model.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "config.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "mobile.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "plan-store.dc2f2bb28cb2.js",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/apple-touch-icon.dc2f2bb28cb2.png",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/hero-gathering.dc2f2bb28cb2.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-192.dc2f2bb28cb2.png",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-512.dc2f2bb28cb2.png",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/icon-maskable-512.dc2f2bb28cb2.png",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-green-gold.dc2f2bb28cb2.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "assets/logo-mark.dc2f2bb28cb2.webp",
+      "release": "new",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "release": "new",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

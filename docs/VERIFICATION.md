@@ -47,3 +47,15 @@ Initial deployment succeeded and the public page passed eleven browser-flow chec
 - Public browser-check timestamp: 2026-12-30T02:39:35.638Z.
 - Responsive header and studio screenshots are retained in `docs/screenshots/`.
 - Reservation destination is still unconfigured. Pricing/inventory require owner approval before live booking. Physical iOS/Android installation remains unverified.
+
+## Scene-first redesign and mixed-cache correction
+
+Supersedes the earlier visual approval after Anthony's actual phone screenshot exposed a release mismatch and an inadequate creative direction.
+
+- Built release: `dc2f2bb28cb2`; all 13 unit tests pass.
+- Twelve mobile/PWA checks pass against the fingerprinted build, including saved-selection privacy, request handoff and offline calculation.
+- Ten seeded-cache upgrade checks pass: reproduce the broken prior-CSS header, upgrade without clearing browser storage, verify one fingerprinted module/style graph, preserve unrelated local state, render a bounded logo, then reload the latest functional scene offline. No missing deployed assets.
+- Chrome DevTools MCP inspected actual DOM snapshot, console and network. At390px: header76px, mark56×42px at y16.5px; no horizontal overflow and no console warnings/errors. All runtime requests returned200 with matching release fingerprints.
+- Independent Playwright WebKit27.2 review at320px,390px and1440px found no overflow or runtime errors and approved the materially different scene-first direction. Guest/occasion choices, saved selections and request handoff were exercised. This is engine testing, not physical Safari installation.
+- Final illustration contrast, caption-state and secondary-label readability were corrected. The phone opening screenshot and built PWA report are retained here.
+- Rates remain proposed and stock unverified. Reservation delivery remains unconnected; the site truthfully exports an unsent request draft.
