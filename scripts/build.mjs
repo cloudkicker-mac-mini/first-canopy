@@ -2,7 +2,7 @@ import {mkdir,readFile,writeFile,readdir,rm} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 // One release fingerprint covers the complete runtime graph. Old cached HTML
 // can never accidentally load a different release's CSS or ES modules.
-const runtime=['index.html','styles.css','app.js','model.js','config.js','mobile.js','plan-store.js','sw.js','manifest.webmanifest'];
+const runtime=['index.html','styles.css','app.js','model.js','config.js','inquiry.js','mobile.js','plan-store.js','sw.js','manifest.webmanifest'];
 async function walk(dir){const out=[];for(const e of await readdir(dir,{withFileTypes:true})){const p=`${dir}/${e.name}`;out.push(...(e.isDirectory()?await walk(p):[p]));}return out;}
 const assets=(await walk('assets')).sort();
 const source=new Map(await Promise.all([...runtime,...assets].map(async p=>[p,await readFile(p)])));

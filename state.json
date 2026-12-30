@@ -1,7 +1,7 @@
 {
-  "task": "Build First Canopy one-page website and event builder",
-  "stage": "complete",
-  "nextStep": "Anthony reviews Explore/Build preview; business inbox and approved rates/inventory remain for launch",
+  "task": "Finish customer-facing First Canopy mockup",
+  "stage": "publishing-final-mockup-preview",
+  "nextStep": "Verify GitHub preview and send updated link",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,37 +14,43 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T03:09:07.525865+00:00",
+  "timestamp": "2026-12-30T03:43:42.091571+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
   "runtimeCommit": "8d1d1bd75f007e090a87d164b365f774d9b50ed3",
   "verification": {
-    "unitTestsPassed": 13,
+    "unitTestsPassed": 16,
     "publicMobileChecksPassed": 16,
-    "independentReview": "WebKit320x568/390x700/844 approved; sticky estimate jump has25px clearance after correction",
+    "independentReview": "WebKit320/390 copy, form, privacy approved; RFC mailto space encoding fixed",
     "physicalPhoneInstallation": "unverified",
     "builtPwaChecksPassed": 16,
     "seededCacheUpgradeChecksPassed": 10,
-    "chromeDevTools": "snapshot,console,network,geometry,screenshot verified"
+    "chromeDevTools": "snapshot,console,network,geometry,screenshot verified",
+    "quoteMockupChecksPassed": 6
   },
-  "remainingBusinessSetup": [
-    "Monitored reservation inbox",
-    "Approved rates and verified inventory",
-    "Business operating readiness and booking terms"
-  ],
   "diagnosis": {
     "reproduced": "old7503f61 CSS with1f5d957 HTML",
     "viewport": 390,
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "634d2441ee2e",
+  "release": "bdf9bd886cfe",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
     "No Get app button",
     "Bottom navigation visible and usable during Build",
     "Roomier single scrolling workspace; no trapped tiny control panel"
+  ],
+  "scope": "GitHub preview with finished customer-facing copy. Not custom-domain production deployment or business activation.",
+  "mockupIdentity": {
+    "domain": "firstcanopyrental.com",
+    "email": "hello@firstcanopyrental.com"
+  },
+  "futureProductionSetup": [
+    "Monitored reservation inbox",
+    "Approved rates and verified inventory",
+    "Business operating readiness and booking terms"
   ]
 }

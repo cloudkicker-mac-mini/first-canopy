@@ -72,3 +72,9 @@ Publication: runtime commit `0dd252b94cf025bf71aac1a2ffc3bb5308b446f5`, [success
 - Open-air selections stay open-air when guest count changes. Saved plans remain selection-only; offline estimates and unsent request behavior remain intact. Physical-device installation remains unverified.
 
 Published runtime `8d1d1bd75f007e090a87d164b365f774d9b50ed3`; [Pages run52668387617 succeeded](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52668387617). Public HTML confirms release634d2441ee2e. All16 mobile/PWA checks pass against the public URL at2026-12-30T03:08:39.614Z, with no JavaScript errors.
+
+## Final customer-facing mockup
+
+Scope clarified by Anthony: update the GitHub preview as a finished-looking website using firstcanopyrental.com / hello@firstcanopyrental.com. This is not production domain/mail/business activation. Internal launch-planning/proposed-inventory messages are removed; ordinary estimate and written-quote language remains.
+
+Release bdf9bd886cfe:16 unit tests and6 quote-flow browser checks pass. Independent WebKit320/390 copy/layout/privacy review approved; mailto subject/body percent-encoding corrected. The quote demonstration includes the full plan and notes without a forced download, with Copy/Save/Open-email fallbacks. The external email-app launch was stubbed for browser QA; no email was sent and no booking was made.

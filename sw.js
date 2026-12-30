@@ -1,6 +1,6 @@
 // Public app files only. No form values or request packets enter Cache Storage.
 const VERSION='first-canopy-shell-dev-v4';
-const SHELL=['./','./index.html','./styles.css','./app.js','./mobile.js','./plan-store.js','./model.js','./config.js','./manifest.webmanifest','./assets/logo-green-gold.webp','./assets/logo-mark.webp','./assets/hero-gathering.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable-512.png','./assets/apple-touch-icon.png'];
+const SHELL=['./','./index.html','./styles.css','./app.js','./mobile.js','./plan-store.js','./model.js','./config.js','./inquiry.js','./manifest.webmanifest','./assets/logo-green-gold.webp','./assets/logo-mark.webp','./assets/hero-gathering.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-maskable-512.png','./assets/apple-touch-icon.png'];
 const shellPaths=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(VERSION);

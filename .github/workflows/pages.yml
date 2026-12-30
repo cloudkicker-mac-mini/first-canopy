@@ -12,6 +12,7 @@ on:
       - "manifest.webmanifest"
       - "model.js"
       - "config.js"
+      - "inquiry.js"
       - "assets/**"
       - "scripts/**"
       - "tests/**"
