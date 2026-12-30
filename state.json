@@ -1,7 +1,7 @@
 {
-  "task": "Make canopy overlap deliberate with transparent negative-space letter clearance",
-  "stage": "complete",
-  "nextStep": "Owner reviews intentional overlap and letter clearance",
+  "task": "Increase canopy-wordmark overlap substantially",
+  "stage": "bolder-logo-verified",
+  "nextStep": "Publish large overlapping canopy",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:33:35.382614+00:00",
+  "timestamp": "2026-12-30T04:34:55.415975+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "cd58b75b931f",
+  "release": "ebffcfeae99e",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
