@@ -1,7 +1,7 @@
 {
   "task": "Build First Canopy one-page website and event builder",
-  "stage": "publishing",
-  "nextStep": "Commit and push scene-first release, verify GitHub Pages and deliver preview",
+  "stage": "complete",
+  "nextStep": "Anthony reviews redesigned mobile preview; reservation inbox and approved rates/inventory still required for live inquiries",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -10,17 +10,19 @@
     "docs/BUSINESS-LAUNCH-PLAN.md",
     "docs/ASSETS.md",
     "assets/logo-green-gold.png",
-    "assets/hero-gathering.webp"
+    "assets/hero-gathering.webp",
+    "docs/REDESIGN-DECISIONS.md",
+    "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T02:55:14.481159+00:00",
+  "timestamp": "2026-12-30T02:56:26.943798+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
-  "runtimeCommit": "1f5d95728578a33ab26a9df9f14e4aebea9eb418",
+  "runtimeCommit": "0dd252b94cf025bf71aac1a2ffc3bb5308b446f5",
   "verification": {
     "unitTestsPassed": 13,
     "publicMobileChecksPassed": 12,
-    "independentReview": "Final WebKit320/390 approved; no remaining blockers",
+    "independentReview": "Final WebKit320/390 approved; no remaining release blockers",
     "physicalPhoneInstallation": "unverified",
     "builtPwaChecksPassed": 12,
     "seededCacheUpgradeChecksPassed": 10,

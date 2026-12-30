@@ -59,3 +59,5 @@ Supersedes the earlier visual approval after Anthony's actual phone screenshot e
 - Independent Playwright WebKit27.2 review at320px,390px and1440px found no overflow or runtime errors and approved the materially different scene-first direction. Guest/occasion choices, saved selections and request handoff were exercised. This is engine testing, not physical Safari installation.
 - Final illustration contrast, caption-state and secondary-label readability were corrected. The phone opening screenshot and built PWA report are retained here.
 - Rates remain proposed and stock unverified. Reservation delivery remains unconnected; the site truthfully exports an unsent request draft.
+
+Publication: runtime commit `0dd252b94cf025bf71aac1a2ffc3bb5308b446f5`, [successful GitHub Pages run](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52666687716). Public HTML confirms release `dc2f2bb28cb2`; all twelve mobile/PWA checks also pass against the public site, with no JavaScript errors. Physical-device installation remains unverified.

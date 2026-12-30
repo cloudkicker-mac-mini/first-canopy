@@ -1,6 +1,6 @@
 {
-  "base": "http://127.0.0.1:4175/",
-  "checkedAt": "2026-12-30T02:54:30.707Z",
+  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=dc2f2bb28cb2",
+  "checkedAt": "2026-12-30T02:56:05.150Z",
   "checks": [
     "Manifest scope/start and square branded icons resolve under project subpath",
     "Service worker installed and controls project scope",
@@ -72,22 +72,22 @@
     {
       "key": "first-canopy-shell-dc2f2bb28cb2",
       "urls": [
-        "http://127.0.0.1:4175/",
-        "http://127.0.0.1:4175/index.html",
-        "http://127.0.0.1:4175/manifest.webmanifest",
-        "http://127.0.0.1:4175/styles.dc2f2bb28cb2.css",
-        "http://127.0.0.1:4175/app.dc2f2bb28cb2.js",
-        "http://127.0.0.1:4175/model.dc2f2bb28cb2.js",
-        "http://127.0.0.1:4175/config.dc2f2bb28cb2.js",
-        "http://127.0.0.1:4175/mobile.dc2f2bb28cb2.js",
-        "http://127.0.0.1:4175/plan-store.dc2f2bb28cb2.js",
-        "http://127.0.0.1:4175/assets/apple-touch-icon.dc2f2bb28cb2.png",
-        "http://127.0.0.1:4175/assets/hero-gathering.dc2f2bb28cb2.webp",
-        "http://127.0.0.1:4175/assets/icon-192.dc2f2bb28cb2.png",
-        "http://127.0.0.1:4175/assets/icon-512.dc2f2bb28cb2.png",
-        "http://127.0.0.1:4175/assets/icon-maskable-512.dc2f2bb28cb2.png",
-        "http://127.0.0.1:4175/assets/logo-green-gold.dc2f2bb28cb2.webp",
-        "http://127.0.0.1:4175/assets/logo-mark.dc2f2bb28cb2.webp"
+        "https://cloudkicker-mac-mini.github.io/first-canopy/",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/index.html",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/manifest.webmanifest",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/styles.dc2f2bb28cb2.css",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/app.dc2f2bb28cb2.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/model.dc2f2bb28cb2.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/config.dc2f2bb28cb2.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/mobile.dc2f2bb28cb2.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/plan-store.dc2f2bb28cb2.js",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/apple-touch-icon.dc2f2bb28cb2.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/hero-gathering.dc2f2bb28cb2.webp",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-192.dc2f2bb28cb2.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-512.dc2f2bb28cb2.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-maskable-512.dc2f2bb28cb2.png",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-green-gold.dc2f2bb28cb2.webp",
+        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-mark.dc2f2bb28cb2.webp"
       ]
     }
   ],
