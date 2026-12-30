@@ -4,9 +4,9 @@ A one-page, forest-green/ivory/gold website with an animated miniature event des
 
 ## Mobile-first app experience
 
-The opening itself is a playable event scene with occasion choices, quick guest counts and a live estimate. On phones, Make it yours or Build opens a full-screen event studio: the live scene stays above a scrolling thumb-control sheet, with Guests/Rentals/Estimate tabs and a persistent estimate/request action. Guest chips immediately arrange suggested rentals; individual quantities remain adjustable. Device-local saved plans contain rental selections only.
+Explore is the default browser and installed-app entry, with a roomy browse/inspiration surface. Build opens the calculator workspace. The Explore / Build / Collection / Saved bottom navigation stays visible and usable during Build, with the live estimate/request action above it. The workspace scrolls naturally rather than trapping controls in a short independently scrolling panel. Guest choices immediately arrange suggested rentals; individual quantities remain adjustable. Device-local saved plans contain rental selections only.
 
-The scoped web manifest and service worker support installation and offline planning after an initial online visit. The installed launch URL opens the studio. iOS uses Safari's Share → Add to Home Screen flow; browser support varies. Actual installation on physical iOS/Android devices has not been verified. Offline planning never sends requests or confirms reservations.
+The scoped web manifest and service worker support offline planning after an initial online visit. There is no Get the app promotion button. An explicit `?app=1` link remains available for entering Build directly. Actual installation on physical iOS/Android devices has not been verified. Offline planning never sends requests or confirms reservations.
 
 Compact branding uses the approved canopy symbol with readable live text. The full stacked logo is kept large in the footer; small decorative placements and app icons use the symbol rather than squeezing the full logo.
 

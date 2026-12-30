@@ -61,3 +61,12 @@ Supersedes the earlier visual approval after Anthony's actual phone screenshot e
 - Rates remain proposed and stock unverified. Reservation delivery remains unconnected; the site truthfully exports an unsent request draft.
 
 Publication: runtime commit `0dd252b94cf025bf71aac1a2ffc3bb5308b446f5`, [successful GitHub Pages run](https://github.com/cloudkicker-mac-mini/first-canopy/actions/runs/52666687716). Public HTML confirms release `dc2f2bb28cb2`; all twelve mobile/PWA checks also pass against the public site, with no JavaScript errors. Physical-device installation remains unverified.
+
+## Explore / Build navigation revision
+
+- Release `634d2441ee2e`:13 unit tests,16 built mobile/PWA checks and10 seeded-cache upgrade checks pass.
+- Explore is the normal and standalone entry, including a legacy installed `?app=1` launch. Explicit `?view=build` remains a direct calculator link. No Get app node or installation promotion remains.
+- Persistent dock passes real hit-testing during Build. Its top equals the estimate/request bar's bottom at320×568 and390×700/844; no overlap. Explore/Build retain choices; Collection, Saved, history and keyboard flows work.
+- Chrome DevTools MCP measured the prior control panel at94.6px high and hidden dock. New workspace uses ordinary document scrolling, with a540px natural-content panel at320px, not a forced tiny scroll box. Snapshot/console/network checked.
+- Independent WebKit review approved320×568,390×700 and390×844. Sticky estimate-jump underlap was corrected: Chrome geometry now places its title25px below the sticky tabs at320px.
+- Open-air selections stay open-air when guest count changes. Saved plans remain selection-only; offline estimates and unsent request behavior remain intact. Physical-device installation remains unverified.

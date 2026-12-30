@@ -26,3 +26,8 @@ Browser emulation can verify mobile viewport behavior, manifest resolution, serv
 ## Atomic release updates
 
 The build fingerprints the runtime graph, including CSS, every ES module and referenced images. New HTML cannot reuse a prior release's stylesheet URL. The worker installs the complete public shell with HTTP-cache bypass before activation, retains recent shells for existing tabs, and falls back to its own paired HTML offline. User form values are never cached. A controlled test seeds the actual old-CSS/new-HTML failure, then upgrades online and reloads offline; this is separate from clean-browser testing.
+
+
+## Explore / Build revision
+
+Explore is the normal browser and standalone entry. Build is an explicit calculator destination; the dock remains visible and interactive, with the live estimate/request action above it. The old fixed scene + independently scrolling controls arrangement left only about94.6px for controls at320×568 and hid the dock. Replace that constraint with a naturally scrolling workspace, not smaller typography or shorter touch targets. No Get app action is shown. Direct Build links remain intentional deep links, not the manifest default.

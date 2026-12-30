@@ -34,3 +34,12 @@ Use the approved canopy symbol with readable live wordmark text in compact heade
 Provide a real project-relative manifest, scoped service worker, offline public app shell after an online visit, private saved rental selections, honest installation guidance and a direct studio launch. Never cache or persist contact fields, or imply that an offline export sends a request or reserves stock.
 
 Verify the actual deployment subpath, 390px and 320px viewports, immediate guest/quantity feedback, request handoff, reduced motion, saved-plan privacy and offline reload/calculation. Physical phone installation remains a separate verification step.
+
+## Explore / Build revision — December 29, 2026
+
+- Default browser and installed/PWA entry is Explore. Explicit Build deep links remain available.
+- No Get the app button or install-promotion action.
+- Bottom navigation remains visible, interactive and correctly highlighted in Explore and Build.
+- Build is the calculator workspace, with natural scrolling and usable controls on short phone viewports; no tiny independently scrolling control pane.
+- Persistent estimate/request action sits above the bottom navigation without obscuring inputs. Explore, Collection and Saved remain usable from Build.
+- Rental selections survive view switches. Saved-plan privacy, offline planning and honest request behavior remain unchanged.

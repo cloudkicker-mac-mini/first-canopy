@@ -1,33 +1,37 @@
 {
-  "base": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=dc2f2bb28cb2",
-  "checkedAt": "2026-12-30T02:56:05.150Z",
+  "base": "http://127.0.0.1:4175/",
+  "checkedAt": "2026-12-30T03:07:13.675Z",
   "checks": [
     "Manifest scope/start and square branded icons resolve under project subpath",
     "Service worker installed and controls project scope",
-    "390px studio keeps scene and persistent request action in viewport",
+    "Explore is default, no Get app button, persistent four-action navigation",
+    "Build keeps bottom navigation visible, interactive and below estimate bar",
     "Guest chip immediately arranges seats, tables, and suggested tent",
     "Quick guests, auto-arrange, rental steps update scene and estimate immediately",
     "Saved plans contain rental selections only",
     "Request action exits studio to usable contact form",
-    "App launch URL opens directly into studio",
+    "Installed manifest launch defaults to Explore",
+    "Explore/Build switch preserves selections; Collection and Saved work from Build",
     "Offline reload retains shell and working scene/calculator with explicit offline status",
     "Quick controls remain usable with reduced motion",
-    "320px narrow viewport has no horizontal overflow",
+    "Changing guest count preserves an explicitly selected open-air plan",
+    "320x568 controls reachable with natural scrolling and usable persistent navigation",
+    "Standalone and legacy installed launches start in Explore; explicit Build deep link still works",
     "No page JavaScript errors during mobile/offline interactions"
   ],
   "geometry": {
     "scene": {
-      "top": 116,
-      "bottom": 335.4375,
-      "height": 219.4375
+      "top": 123.390625,
+      "bottom": 423.390625,
+      "height": 300
     },
     "tabs": {
-      "top": 386.4375,
-      "bottom": 438.4375
+      "top": 469.390625,
+      "bottom": 538.390625
     },
     "bottom": {
-      "top": 771.8125,
-      "bottom": 844
+      "top": 684,
+      "bottom": 768
     },
     "viewport": 844,
     "overflow": false
@@ -37,7 +41,7 @@
     "name": "First Canopy Event Studio",
     "short_name": "First Canopy",
     "description": "Plan your gathering with playful tents, tables and chairs. Save rental selections and prepare an event request.",
-    "start_url": "./?app=1",
+    "start_url": "./",
     "scope": "./",
     "display": "standalone",
     "background_color": "#153c30",
@@ -49,19 +53,19 @@
     ],
     "icons": [
       {
-        "src": "assets/icon-192.dc2f2bb28cb2.png",
+        "src": "assets/icon-192.634d2441ee2e.png",
         "sizes": "192x192",
         "type": "image/png",
         "purpose": "any"
       },
       {
-        "src": "assets/icon-512.dc2f2bb28cb2.png",
+        "src": "assets/icon-512.634d2441ee2e.png",
         "sizes": "512x512",
         "type": "image/png",
         "purpose": "any"
       },
       {
-        "src": "assets/icon-maskable-512.dc2f2bb28cb2.png",
+        "src": "assets/icon-maskable-512.634d2441ee2e.png",
         "sizes": "512x512",
         "type": "image/png",
         "purpose": "maskable"
@@ -70,24 +74,24 @@
   },
   "cacheEntries": [
     {
-      "key": "first-canopy-shell-dc2f2bb28cb2",
+      "key": "first-canopy-shell-634d2441ee2e",
       "urls": [
-        "https://cloudkicker-mac-mini.github.io/first-canopy/",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/index.html",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/manifest.webmanifest",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/styles.dc2f2bb28cb2.css",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/app.dc2f2bb28cb2.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/model.dc2f2bb28cb2.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/config.dc2f2bb28cb2.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/mobile.dc2f2bb28cb2.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/plan-store.dc2f2bb28cb2.js",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/apple-touch-icon.dc2f2bb28cb2.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/hero-gathering.dc2f2bb28cb2.webp",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-192.dc2f2bb28cb2.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-512.dc2f2bb28cb2.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/icon-maskable-512.dc2f2bb28cb2.png",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-green-gold.dc2f2bb28cb2.webp",
-        "https://cloudkicker-mac-mini.github.io/first-canopy/assets/logo-mark.dc2f2bb28cb2.webp"
+        "http://127.0.0.1:4175/",
+        "http://127.0.0.1:4175/index.html",
+        "http://127.0.0.1:4175/manifest.webmanifest",
+        "http://127.0.0.1:4175/styles.634d2441ee2e.css",
+        "http://127.0.0.1:4175/app.634d2441ee2e.js",
+        "http://127.0.0.1:4175/model.634d2441ee2e.js",
+        "http://127.0.0.1:4175/config.634d2441ee2e.js",
+        "http://127.0.0.1:4175/mobile.634d2441ee2e.js",
+        "http://127.0.0.1:4175/plan-store.634d2441ee2e.js",
+        "http://127.0.0.1:4175/assets/apple-touch-icon.634d2441ee2e.png",
+        "http://127.0.0.1:4175/assets/hero-gathering.634d2441ee2e.webp",
+        "http://127.0.0.1:4175/assets/icon-192.634d2441ee2e.png",
+        "http://127.0.0.1:4175/assets/icon-512.634d2441ee2e.png",
+        "http://127.0.0.1:4175/assets/icon-maskable-512.634d2441ee2e.png",
+        "http://127.0.0.1:4175/assets/logo-green-gold.634d2441ee2e.webp",
+        "http://127.0.0.1:4175/assets/logo-mark.634d2441ee2e.webp"
       ]
     }
   ],
