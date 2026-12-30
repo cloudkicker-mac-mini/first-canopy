@@ -1,7 +1,7 @@
 {
   "task": "Footprint fix and continuous rental builder with saved progress",
-  "stage": "publishing",
-  "nextStep": "Verify public builder flow and saved progress",
+  "stage": "complete",
+  "nextStep": "Await feedback on the integrated rental mockup; live submission/status backend remains outside this preview",
   "blockers": [],
   "artifacts": [
     "layout.js",
@@ -11,6 +11,14 @@
     "styles.css",
     "tests/layout.test.js"
   ],
-  "timestamp": "2026-12-30T05:15:33.104444+00:00",
-  "release": "ca6b910ffb61"
+  "timestamp": "2026-12-30T05:17:14.264164+00:00",
+  "release": "ca6b910ffb61",
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=ca6b910ffb61&view=build",
+  "verification": [
+    "29 unit tests pass",
+    "16 updated PWA checks pass",
+    "Local and public WebKit320/390 full builder\u2192request\u2192Saved flow and footprint regressions pass",
+    "Custom120guest count and quote scope survive reload; contact details never saved",
+    "Pages52685281765 succeeded and public release matches"
+  ]
 }
