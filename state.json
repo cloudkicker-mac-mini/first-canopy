@@ -1,7 +1,7 @@
 {
-  "task": "Unify First Canopy symbol and lettering into proportion-locked logo assets",
-  "stage": "complete",
-  "nextStep": "Owner reviews cohesive horizontal/stacked logos",
+  "task": "Add organic overlap and plane break to logo lockups",
+  "stage": "logo-plane-verified",
+  "nextStep": "Publish refined overlapping logo",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:27:11.250244+00:00",
+  "timestamp": "2026-12-30T04:29:32.580214+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -37,7 +37,7 @@
     "brokenMarkWidth": 270.90625,
     "freshMarkWidth": 56
   },
-  "release": "9c7b28cf601a",
+  "release": "4f447c39a6f8",
   "requirements": [
     "Default Explore including standalone launch",
     "Separate Build calculator",
