@@ -2,6 +2,14 @@
 
 A one-page, forest-green/ivory/gold website with an animated miniature event designer and transparent launch estimates. Built for a Tulalip member-owned business starting with tents, tables and chairs.
 
+## Mobile-first app experience
+
+On phones, Build opens a full-screen event studio: the live scene stays above a scrolling thumb-control sheet, with Guests/Rentals/Estimate tabs and a persistent estimate/request action. Guest chips immediately arrange suggested rentals; individual quantities remain adjustable. Device-local saved plans contain rental selections only.
+
+The scoped web manifest and service worker support installation and offline planning after an initial online visit. The installed launch URL opens the studio. iOS uses Safari's Share → Add to Home Screen flow; browser support varies. Actual installation on physical iOS/Android devices has not been verified. Offline planning never sends requests or confirms reservations.
+
+Compact branding uses the approved canopy symbol with readable live text. The full stacked logo is kept large in the footer; small decorative placements and app icons use the symbol rather than squeezing the full logo.
+
 **Repository:** https://github.com/cloudkicker-mac-mini/first-canopy
 
 **GitHub Pages preview:** https://cloudkicker-mac-mini.github.io/first-canopy/
@@ -23,6 +31,9 @@ Open http://localhost:4173 for local development. `npm run build` creates the st
 - `config.js`: monitored reservation inbox. It is intentionally empty until the owner supplies a business destination. The static website does not submit data to a server; even with email configured it opens a draft that the visitor must send.
 - `model.js`: single source of proposed rates, presets, quantities, seating suggestions and price calculation.
 - `assets/logo-green-gold.png`: supplied logo concept.
+- `assets/logo-mark.png`: responsive symbol-only derivative; `.webp` is used in the header.
+- `assets/logo-horizontal-black.png`: horizontal brand-library variation with a larger descriptor, not the compact live-text header.
+- `manifest.webmanifest`, `sw.js`, `mobile.js`, `plan-store.js`: app launch, offline shell, mobile studio and private local selection storage. Bump the service-worker cache version when changing cached runtime assets.
 - `assets/hero-gathering.webp`: generated illustrative setting, not a photo of a completed job.
 
 ## Reservation behavior

@@ -27,3 +27,13 @@ Deployment target: https://cloudkicker-mac-mini.github.io/first-canopy/
 Source: https://github.com/cloudkicker-mac-mini/first-canopy
 
 Public deployment verification will be added after GitHub Pages reports success and the hosted page is tested.
+
+## Mobile-first PWA revision
+
+- 13/13 unit tests pass, including private selection-only saved plans, malformed/bounded storage, state validation and project-relative manifest/icon configuration.
+- Phone studio tested at 390×844: live scene and persistent request action remain visible while controls scroll independently. A 320px narrow viewport has no horizontal overflow.
+- Quick guest chips immediately adjust chairs, tables and suggested canopy; per-item changes immediately update the scene and estimate. The default mobile cutaway is explicitly labeled; the white roof remains available.
+- Project-subpath test at `/first-canopy/`: manifest start/scope and all square app icons resolve; service worker installs and controls the correct path. Offline reload successfully opens the studio and calculator after shell caching.
+- Cache inspection contains only allowlisted public app-shell resources. Saved plans contain normalized choices and timestamps, no customer form fields. Requests remain unsent drafts.
+- Independent reviewer approved mobile behavior, request handoff/focus restoration, saved-plan privacy, scoped caching, manifest/icons and offline reload. Physical iOS/Android home-screen installation is not verified.
+- First deployed version `7503f61` passed the original eleven functional browser checks on the public URL. The mobile/PWA revision is being published separately after these local checks.

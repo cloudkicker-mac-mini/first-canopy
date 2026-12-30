@@ -1,0 +1,24 @@
+# Mobile-first event planner
+
+Owner steering, December 29, 2026: most leads will come from phones. The primary planning experience must feel immediate, visual, and enjoyable on a phone. Desktop remains supported. A small version of the desktop form is not sufficient.
+
+## Product requirements
+
+- Scene-first studio with selected rentals visible while thumb-friendly controls are adjusted.
+- Persistent proposed estimate and reservation-request action; tabs/sheets rather than a long control wall above the scene.
+- Native-feeling transitions without delayed price updates, inaccessible gesture-only controls, audio or forced motion.
+- Actual approved canopy symbol plus readable live typography for compact headers. The full stacked logo is not to be squeezed into a tiny header or used as a text-heavy app icon.
+- Saved rental selections, safe share links, and an installed launch that opens the studio. Never persist contact form details.
+- Install support that reflects browser capabilities. Safari instructions are not a native install prompt or proof of completed installation.
+- Offline shell and planning after an initial online visit. Offline estimates and exports remain drafts, not sent inquiries or stock holds.
+
+## Implementation references
+
+- [Manifest start URL](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/start_url): relative start and scope must resolve under the GitHub Pages project path, not the account root.
+- [Manifest scope](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/scope): keep navigation inside this application.
+- [Installation UX](https://web.dev/learn/pwa/installation-prompt): use the browser prompt when available and accurate manual instructions where necessary.
+- [Service workers](https://web.dev/learn/pwa/service-workers): offline support starts after registration and shell caching; a first-ever offline visit cannot load an uncached app.
+
+## Verification boundary
+
+Browser emulation can verify mobile viewport behavior, manifest resolution, service-worker control, offline reload and local interactions. It does not prove installation on a physical iPhone or Android device. Report that distinction clearly.

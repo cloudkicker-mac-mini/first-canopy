@@ -24,3 +24,8 @@ Capture contact name/email, optional phone, future local event date, location, o
 - Reservation has honest delivery state, no secret/private inbox exposed without instruction.
 - GitHub Pages deployment and public URL checked after publishing, or exact blocker reported.
 - Docs include dated primary-source market research, business launch roadmap, pricing rationale, editable config and go-live requirements.
+
+## Mobile-first PWA steering — December29
+Anthony clarified phone leads are primary; the planner must feel native and fun, not just a responsive desktop page. Add a scene-first full-screen mobile studio with quick animated controls, thumb-reachable bottom sheet/tabs, persistent estimate/request action, safe-area support and readable44px targets. Retain marketing page and desktop compatibility. Use actual approvedlogo forappicons; no substitutes.
+
+Add real web manifest, scoped serviceworker, offline shell/planning afterfirstvisit, savedselection-onlyplans, install prompt when supported and accurateSafari instructions. Standalone/app launch enters studio. No contactPII insavedplans/caches/sharelinks; no fakeoffline requestsend or booking. Testat390px, standaloneCSS, offline navigation/calculation/export, worker/manifest projectsubpath and updatedappassets.
