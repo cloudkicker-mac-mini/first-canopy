@@ -1,7 +1,7 @@
 {
   "task": "Remove redundant Build header and relocate Save to scene toolbar",
-  "stage": "barless-build-verified",
-  "nextStep": "Publish compact Build with Save in scene toolbar",
+  "stage": "complete",
+  "nextStep": "Owner reviews Build without redundant header",
   "blockers": [],
   "artifacts": [
     "SPEC.md",
@@ -14,7 +14,7 @@
     "docs/REDESIGN-DECISIONS.md",
     "docs/release-upgrade-verification.json"
   ],
-  "timestamp": "2026-12-30T04:42:35.435780+00:00",
+  "timestamp": "2026-12-30T04:43:53.477181+00:00",
   "publicUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/",
   "studioUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?app=1",
   "repository": "https://github.com/cloudkicker-mac-mini/first-canopy",
@@ -55,5 +55,5 @@
     "Approved rates and verified inventory",
     "Business operating readiness and booking terms"
   ],
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=5daaff73f293"
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=066288467454"
 }
