@@ -1,11 +1,19 @@
 {
   "task": "Two-line planner navigation labels",
-  "stage": "publishing",
-  "nextStep": "Verify GitHub Pages release",
+  "stage": "complete",
+  "nextStep": "Await design feedback",
   "blockers": [],
   "artifacts": [
     "mobile.js",
     "styles.css"
   ],
-  "timestamp": "2026-12-30T04:54:02.294821+00:00"
+  "timestamp": "2026-12-30T04:55:08.967513+00:00",
+  "release": "f6c2fda25c20",
+  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=f6c2fda25c20",
+  "verification": [
+    "22 unit tests pass",
+    "WebKit 320/390: 69px tabs; no overflow; tap and keyboard pass",
+    "Public WebKit labels and navigation verified",
+    "Pages run 52682480433 succeeded"
+  ]
 }
