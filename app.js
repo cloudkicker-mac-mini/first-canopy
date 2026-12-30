@@ -83,7 +83,7 @@ $('#request-form').addEventListener('submit',e=>{
  if(!uri){$('#form-status').textContent='A quote contact is not available yet. Save your selections below to keep your plan.';$('#form-status').focus();return;}
  lastRequest=packet(contact);quoteTools.hidden=false;$('#open-quote-email').href=uri;
  $('#form-status').textContent='Your email app has been asked to open with your complete request. Send the email there to request your quote. If it did not open, use Open email again or copy the details. Your date is not reserved until confirmed in writing.';
- location.href=uri;$('#form-status').focus();
+ document.dispatchEvent(new CustomEvent('canopy:request-prepared',{detail:{uri,text:lastRequest}}));location.href=uri;if(!document.body.classList.contains('studio-open'))$('#form-status').focus();
 });
 $('#request-form').addEventListener('input',e=>{quoteTools.hidden=true;lastRequest='';if(e.target.setCustomValidity)e.target.setCustomValidity('');});
 const contactReady=Boolean(emailRequest(BUSINESS.reservationEmail,state));

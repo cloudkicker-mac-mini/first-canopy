@@ -1,16 +1,16 @@
 {
-  "task": "Keep furniture inside the selected tent footprint",
-  "stage": "verification",
-  "nextStep": "Check geometry invariants, screenshot reported 56-guest plan, verify overflow and publish",
+  "task": "Footprint fix and continuous rental builder with saved progress",
+  "stage": "publishing",
+  "nextStep": "Verify public builder flow and saved progress",
   "blockers": [],
   "artifacts": [
     "layout.js",
     "app.js",
-    "model.js",
+    "mobile.js",
+    "plan-store.js",
     "styles.css",
-    "scripts/build.mjs",
-    "sw.js",
-    ".github/workflows/pages.yml"
+    "tests/layout.test.js"
   ],
-  "timestamp": "2026-12-30T05:07:06.221098+00:00"
+  "timestamp": "2026-12-30T05:15:33.104444+00:00",
+  "release": "ca6b910ffb61"
 }
