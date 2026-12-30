@@ -11,6 +11,7 @@ on:
       - "sw.js"
       - "manifest.webmanifest"
       - "model.js"
+      - "layout.js"
       - "config.js"
       - "inquiry.js"
       - "assets/**"

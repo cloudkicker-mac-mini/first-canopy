@@ -1,23 +1,16 @@
 {
-  "task": "Tent-first equipment planning",
-  "stage": "complete",
-  "nextStep": "Await feedback on tent-first preview",
+  "task": "Keep furniture inside the selected tent footprint",
+  "stage": "verification",
+  "nextStep": "Check geometry invariants, screenshot reported 56-guest plan, verify overflow and publish",
   "blockers": [],
   "artifacts": [
+    "layout.js",
     "app.js",
-    "mobile.js",
-    "index.html",
+    "model.js",
     "styles.css",
-    "docs/VERIFICATION.md"
+    "scripts/build.mjs",
+    "sw.js",
+    ".github/workflows/pages.yml"
   ],
-  "timestamp": "2026-12-30T05:02:33.774399+00:00",
-  "release": "4c0d1997e67c",
-  "previewUrl": "https://cloudkicker-mac-mini.github.io/first-canopy/?v=4c0d1997e67c&view=build",
-  "verification": [
-    "22 unit tests pass",
-    "16 mobile/PWA checks pass",
-    "Local and public WebKit 320/390/1440 tent sizing, custom quote, keyboard and geometry pass",
-    "Legacy oversized-plan warning and blank custom count rejection verified",
-    "Pages run 52683415001 succeeded; live release matches"
-  ]
+  "timestamp": "2026-12-30T05:07:06.221098+00:00"
 }

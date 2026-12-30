@@ -73,3 +73,5 @@ footer .footer-brand{display:flex;flex:0 0 auto;flex-direction:column;align-item
 .studio-open .tent-guest-planning #fit{font-size:13px;min-height:46px;padding:12px}
 
 .custom-quote-context{padding:14px 16px;border:1px solid #bda864;border-radius:12px;color:#f4edd3;font-size:14px;line-height:1.6;margin:20px 0}
+
+.scene-fit-notice{margin:0;padding:14px 20px;border-top:1px solid #d3bb7a;background:#faf1d9;color:#655025;font-size:13px;line-height:1.6}.scene-fit-notice[hidden]{display:none}
